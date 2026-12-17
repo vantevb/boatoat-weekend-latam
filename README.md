@@ -10,9 +10,9 @@ O mapa representa respostas agrupadas por país ou território de residência. D
 
 ## Publicação
 
-Use GitHub Pages a partir da raiz da branch `root` (pasta `/(root)`). O site é estático e dispensa compilação. Configure a URL pública do aplicativo de contagens em `config.js`. Enquanto estiver vazia, o cartão funciona e a coleta permanece em preparação.
+Use GitHub Pages a partir da raiz da branch `root` (pasta `/(root)`). O site é estático e dispensa compilação. A pesquisa no próprio site envia as respostas ao serviço independente da campanha na Cloudflare. A rota pública recebe o formulário e retorna contagens agrupadas para o mapa. O painel de análise é restrito. Mantenha respostas, credenciais e links de administração fora do repositório.
 
-O serviço recebe uma consulta GET com `data=1` e retorna apenas o estado da pesquisa, o link de resposta e as contagens por região. Nenhum arquivo de respostas, link de edição ou credencial deve ir para o repositório.
+O formulário pergunta sobre três ideias inspiradas em encontros na Tailândia. A opção aberta permite propor outra experiência ou indicar indecisão. A escolha inicial e os cartões compartilhados ficam fora da contagem. O navegador guarda um identificador aleatório de envio para reduzir duplicações. Trata-se de uma amostra voluntária de intenção de compra.
 
 ## Créditos
 

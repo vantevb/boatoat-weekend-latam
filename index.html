@@ -77,7 +77,44 @@ footer{gap:1rem;flex-wrap:wrap;font-size:.92rem;padding:2rem 0}.credit{font-size
 @media(max-width:1010px){header.wrap{flex-wrap:wrap;padding:.85rem 0;row-gap:.85rem}.tools{display:contents}.tools a{display:block;order:3;font-size:.87rem}.langs{order:2}.brand{flex:1 0 50%}.tools a:first-child{margin-left:0}.tools:before{content:"";order:3;width:100%;height:0;margin-bottom:-.8rem}.tools a{padding:0 .18rem}.intro p{font-size:1.05rem}}
 @media(max-width:420px){.tools a{font-size:.81rem}.brand{flex:0 1 auto}.wrap{column-gap:.3rem}.langs button{min-width:1.9rem;padding:.45rem .48rem}}
 @media(min-width:1011px) and (max-width:1220px){.intro{padding-block:2.5rem}h1{font-size:6.55vw}.intro p{font-size:1rem;margin:1.2rem 0}.intro .over{font-size:.75rem}.intro .fanNav{gap:.65rem}.intro .fanNav a{font-size:.93rem}.intro .notice{font-size:.8rem}}
-</style>
+
+.choices{padding:clamp(3rem,6vw,5.7rem) 0 2rem;text-align:center}
+.choices h2{font-size:clamp(2.2rem,4vw,3.7rem);margin:.9rem 0 1rem;letter-spacing:-.038em}
+.choices>p{max-width:43rem;margin:0 auto 2.1rem;color:#584665}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.9rem,2vw,1.8rem)}
+.proposal{position:relative;display:flex;flex-direction:column;cursor:pointer;text-align:left;border:1px solid #e2d3ec;overflow:hidden;border-radius:1.55rem;box-shadow:0 13px 32px #3910490c;transition:box-shadow .2s}
+.proposal:hover{box-shadow:0 13px 30px #39104921}
+.proposal input,.neutral input,.agree input,.duo .agree input{width:1.28rem;height:1.28rem;min-height:0;flex:none;margin:0;accent-color:#652e8f;cursor:pointer}
+.proposal input{position:absolute;z-index:1;right:1rem;top:1rem;box-shadow:0 0 0 4px white;border-radius:50%}
+.proposal:focus-within{outline:3px solid #a067cc;outline-offset:4px}
+.proposal:has(:checked){box-shadow:0 0 0 3px #652e8f;background:#fbf6ff}
+.visual{position:relative}.visual svg{display:block;width:100%}.visual b{position:absolute;left:1rem;top:.8rem;color:white;background:#271137bd;border-radius:2rem;padding:.15rem .65rem;font-size:.86rem;letter-spacing:.12em}
+.desc{flex:1;display:flex;flex-direction:column;gap:1.15rem;padding:clamp(1rem,1.9vw,1.65rem);color:#514060;font-weight:400;line-height:1.46}
+.desc strong{font:600 clamp(1.55rem,2vw,2rem)/1.13 "Bodoni Moda",Georgia,serif;letter-spacing:-.035em;color:#261132}
+.desc b{display:block;text-transform:uppercase;color:#703799;font-size:.76rem;letter-spacing:.14em;margin-bottom:.33rem}
+.pickbtn{display:block;text-align:center;border-radius:2rem;background:var(--soft);color:var(--violet);font-weight:800;padding:.77rem;margin-top:auto}
+.pickbtn span+span,.proposal input:checked~.desc .pickbtn span:first-child{display:none}
+.proposal input:checked~.desc .pickbtn{background:var(--violet);color:white}
+.proposal input:checked~.desc .pickbtn span+span{display:inline}
+.proposal input:checked~.desc .pickbtn:before{content:"✓  "}
+.neutral,.route,.agree,.duo label.agree{display:flex;gap:.8rem;align-items:center;cursor:pointer}
+.route,.neutral{justify-content:center;flex-wrap:wrap;margin:1.65rem auto;font-weight:700;color:var(--violet)}
+.route{gap:1.4rem}.sources{max-width:46rem;margin:2rem auto 0;text-align:left;border-block:1px solid #dfd2e7;padding:1rem 0}.sources summary{cursor:pointer;font-weight:700}.sources a{color:var(--violet)}
+#pesquisa{scroll-margin-top:1rem;align-items:start;gap:5%;padding-top:2rem;padding-bottom:4rem}
+#pesquisa figure{margin:0;position:sticky;top:2rem}
+#pesquisa figure img{width:100%;height:auto;border-radius:1.7rem}
+#survey{min-width:0}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem .9rem;margin-top:1.35rem}
+.fields label{font-weight:700;display:flex;flex-direction:column;justify-content:space-between;gap:.42rem}
+.fields select,.fields input{width:100%;min-width:0;min-height:3.25rem;padding:.65rem;border:1px solid #b8a6ca;background:#fcfaff;border-radius:.8rem;color:var(--ink);font:400 1rem/1.35 "DM Sans",sans-serif;text-overflow:ellipsis}
+#survey :is(input,select):focus-visible{outline:3px solid var(--purple);outline-offset:2px}
+.fields small{display:block;font-weight:400;color:#5b4967;font-size:.9rem}
+.full{grid-column:1/-1}.agree,.duo label.agree{align-items:flex-start;font-weight:500;font-size:.95rem;line-height:1.45;margin:1.25rem 0}
+#survey .recap,#donePanel{padding:1rem 1.25rem;background:var(--soft);border-radius:1rem;color:#421763}
+.recap a{display:block;font-size:.94rem;color:var(--violet)}#result{display:block;font-weight:700;color:#84274a;margin:.85rem 0}
+#donePanel:focus{outline-color:var(--violet)}
+@media(max-width:920px){.three{grid-template-columns:1fr;max-width:40rem;margin:auto}.proposal{display:grid;grid-template-columns:30% 1fr}.visual{background:#432456;overflow:hidden}.visual svg{position:absolute;height:100%;width:auto;left:50%;transform:translateX(-50%)}.proposal input{left:1.35rem;top:3.65rem}.desc{gap:.8rem}.choices{max-width:40rem}#pesquisa{display:block;max-width:40rem}#pesquisa figure{position:static;margin-bottom:2rem}#pesquisa figure img{display:block;width:100%;max-height:24rem;object-fit:cover;object-position:center 34%}}
+@media(max-width:610px){.proposal{display:flex}.visual svg{position:static;width:100%;height:auto;transform:none}.proposal input{left:auto;top:1rem}.fields{grid-template-columns:minmax(0,1fr)}.neutral{flex-wrap:nowrap;text-align:left}.route{gap:.85rem}.desc{padding:1.2rem}.three{gap:1.65rem}#survey .actionBtn{width:100%}}
+.duo .agree input{padding:0;appearance:auto}.proposal .desc strong{font-family:"DM Sans",sans-serif;font-weight:750;font-size:clamp(1.33rem,1.95vw,1.8rem)}.intro .fanNav{flex-wrap:wrap}#pesquisa .small{margin-top:.3rem}@media(min-width:921px) and (max-width:1010px){#pesquisa figure{position:static}}</style>
 </head>
 <body>
 <header class="wrap"><a class="brand" href="https://www.instagram.com/boatoatbrasil/" target="_blank" rel="noopener"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><g transform="translate(20 20)"><ellipse cy="-10" rx="5.5" ry="10"/><ellipse cy="-10" rx="5.5" ry="10" transform="rotate(45)"/><ellipse cy="-10" rx="5.5" ry="10" transform="rotate(90)"/><ellipse cy="-10" rx="5.5" ry="10" transform="rotate(135)"/><ellipse cy="-10" rx="5.5" ry="10" transform="rotate(180)"/><ellipse cy="-10" rx="5.5" ry="10" transform="rotate(225)"/><ellipse cy="-10" rx="5.5" ry="10" transform="rotate(270)"/><ellipse cy="-10" rx="5.5" ry="10" transform="rotate(315)"/><circle r="4" fill="#40165a"/></g></svg>BoatOat Brasil</a><div class="tools"><a href="#weekend" data-i="concept"></a><a href="#mapa" data-i="mapNav"></a><a href="#cartao" data-i="passNav"></a><div class="langs" role="group" aria-label="Idioma / Language"><button lang="pt" data-lang="pt" aria-label="Português">PT</button><button lang="es" data-lang="es" aria-label="Español">ES</button><button lang="en" data-lang="en" aria-label="English">EN</button></div></div></header>
@@ -86,18 +123,30 @@ footer{gap:1rem;flex-wrap:wrap;font-size:.92rem;padding:2rem 0}.credit{font-size
 <div class="over" data-i="over"></div>
 <h1>BoatOat <span>Weekend</span><small>LATAM</small></h1>
 <p data-i="intro"></p>
-<nav class="fanNav"><a class="primary" data-i="suggest" href="#weekend"></a><a class="cta" target="_blank" rel="noopener noreferrer" data-i="action" hidden></a></nav>
+<nav class="fanNav"><a class="primary" data-i="suggest" href="#weekend"></a><a class="cta" href="#pesquisa" data-i="action"></a></nav>
 <small class="notice" data-i="notice"></small></div>
 <div class="photo"><img id="art" src="boatoat.jpg" width="1200" height="735" alt="" fetchpriority="high"></div></section>
-<section class="wrap idea" id="weekend">
-<figure class="portrait"><img id="crowd" src="fans.jpg" width="868" height="1140" alt="" loading="lazy"></figure>
+<section class="wrap choices" id="weekend"><div class="over" data-i="inspiration"></div><h2 id="titleChoice" data-i="titleChoice"></h2><p data-i="infoChoice"></p><div role="radiogroup" aria-labelledby="titleChoice"><div class="three"><label class="proposal"><input type="radio" name="format" form="survey" id="pick0" value="stage" required><span class="visual"><svg aria-hidden="true" viewBox="0 0 380 160"><defs><linearGradient id="sky0" x2="0" y2="1"><stop stop-color="#321349"/><stop offset="1" stop-color="#ae52d4"/></linearGradient></defs><path fill="url(#sky0)" d="M0 0h380v160H0z"/><path fill="#eacaff" opacity=".34" d="M85 0h17l145 136H117zm214 0h-17L134 136h130z"/><ellipse cx="190" cy="136" rx="126" ry="12" fill="#c783ed"/><g fill="#351547" stroke="#ffdcfc" stroke-width="3" transform="rotate(28 190 78)"><rect x="181" y="56" width="18" height="74" rx="9"/><circle cx="190" cy="48" r="22"/><path d="M168 48h44m-41 8h38m-38-16h38"/></g><path d="M0 161l-6 -16" stroke="#ffd99b" stroke-width="5" stroke-linecap="round"/><path d="M17 161l6 -17" stroke="#edd1ff" stroke-width="5" stroke-linecap="round"/><path d="M34 161l-6 -18" stroke="#feabf1" stroke-width="5" stroke-linecap="round"/><path d="M51 161l6 -19" stroke="#ffd99b" stroke-width="5" stroke-linecap="round"/><path d="M68 161l-6 -20" stroke="#edd1ff" stroke-width="5" stroke-linecap="round"/><path d="M85 161l6 -21" stroke="#feabf1" stroke-width="5" stroke-linecap="round"/><path d="M102 161l-6 -22" stroke="#ffd99b" stroke-width="5" stroke-linecap="round"/><path d="M119 161l6 -23" stroke="#edd1ff" stroke-width="5" stroke-linecap="round"/><path d="M136 161l-6 -24" stroke="#feabf1" stroke-width="5" stroke-linecap="round"/><path d="M153 161l6 -25" stroke="#ffd99b" stroke-width="5" stroke-linecap="round"/><path d="M170 161l-6 -26" stroke="#edd1ff" stroke-width="5" stroke-linecap="round"/><path d="M187 161l6 -27" stroke="#feabf1" stroke-width="5" stroke-linecap="round"/><path d="M204 161l-6 -28" stroke="#ffd99b" stroke-width="5" stroke-linecap="round"/><path d="M221 161l6 -29" stroke="#edd1ff" stroke-width="5" stroke-linecap="round"/><path d="M238 161l-6 -30" stroke="#feabf1" stroke-width="5" stroke-linecap="round"/><path d="M255 161l6 -31" stroke="#ffd99b" stroke-width="5" stroke-linecap="round"/><path d="M272 161l-6 -32" stroke="#edd1ff" stroke-width="5" stroke-linecap="round"/><path d="M289 161l6 -33" stroke="#feabf1" stroke-width="5" stroke-linecap="round"/><path d="M306 161l-6 -34" stroke="#ffd99b" stroke-width="5" stroke-linecap="round"/><path d="M323 161l6 -35" stroke="#edd1ff" stroke-width="5" stroke-linecap="round"/><path d="M340 161l-6 -36" stroke="#feabf1" stroke-width="5" stroke-linecap="round"/><path d="M357 161l6 -37" stroke="#ffd99b" stroke-width="5" stroke-linecap="round"/><path d="M374 161l-6 -38" stroke="#edd1ff" stroke-width="5" stroke-linecap="round"/><path d="M391 161l6 -39" stroke="#feabf1" stroke-width="5" stroke-linecap="round"/><path fill="#fff3d6" d="M320 19q0 14 13 14-13 0-13 14 0-14-13-14 13 0 13-14m-22 26q0 8 8 8-8 0-8 8 0-8-8-8 8 0 8-8"/></svg><b>01</b></span><span class="desc"><strong data-i="stage"></strong><span><b data-i="sat"></b><span data-i="stageA"></span></span><span><b data-i="sun"></b><span data-i="stageB"></span></span><span class="pickbtn"><span data-i="choose"></span><span data-i="selectedOpt"></span></span></span></label>
+<label class="proposal"><input type="radio" name="format" form="survey" id="pick1" value="table" required><span class="visual"><svg aria-hidden="true" viewBox="0 0 380 160"><defs><linearGradient id="sky1" x2="0" y2="1"><stop stop-color="#ac76c9"/><stop offset="1" stop-color="#ffdbcc"/></linearGradient></defs><path fill="url(#sky1)" d="M0 0h380v160H0z"/><circle cx="194" cy="100" r="81" fill="#ffe7c9" opacity=".56"/><path fill="#693369" d="M0 118q190-14 380 0v42H0z"/><g transform="translate(145 106) scale(-1,1)"><ellipse cy="18" rx="48" ry="7" fill="#cf91e1"/><circle cx="34" cy="-6" r="14" fill="none" stroke="#fff3f6" stroke-width="6"/><path d="M-34-23h68q0 42-34 42t-34-42" fill="#fff3f6"/><ellipse cy="-23" rx="34" ry="8" fill="#fff3f6"/><ellipse cy="-23" rx="29" ry="5" fill="#743659"/><path d="M0-37c-19-14 11-15 0-34" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g><g transform="translate(233 117) scale(1,1)"><ellipse cy="18" rx="48" ry="7" fill="#cf91e1"/><circle cx="34" cy="-6" r="14" fill="none" stroke="#fff3f6" stroke-width="6"/><path d="M-34-23h68q0 42-34 42t-34-42" fill="#fff3f6"/><ellipse cy="-23" rx="34" ry="8" fill="#fff3f6"/><ellipse cy="-23" rx="29" ry="5" fill="#743659"/><path d="M0-37c-19-14 11-15 0-34" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g><path d="M71 113L52 57m19 56 7-70m-7 70 23-51" stroke="#51224f" stroke-width="3"/><path fill="#532463" d="M55 120l6-33h19l5 33z"/><g fill="#fff1d5"><circle cx="52" cy="57" r="9"/><circle cx="78" cy="43" r="11"/><circle cx="94" cy="62" r="7"/></g><path fill="#fff3d6" d="M320 19q0 14 13 14-13 0-13 14 0-14-13-14 13 0 13-14m-22 26q0 8 8 8-8 0-8 8 0-8-8-8 8 0 8-8"/></svg><b>02</b></span><span class="desc"><strong data-i="table"></strong><span><b data-i="sat"></b><span data-i="tableA"></span></span><span><b data-i="sun"></b><span data-i="tableB"></span></span><span class="pickbtn"><span data-i="choose"></span><span data-i="selectedOpt"></span></span></span></label>
+<label class="proposal"><input type="radio" name="format" form="survey" id="pick2" value="trip" required><span class="visual"><svg aria-hidden="true" viewBox="0 0 380 160"><defs><linearGradient id="sky2" x2="0" y2="1"><stop stop-color="#9b66cd"/><stop offset="1" stop-color="#ffc899"/></linearGradient></defs><path fill="url(#sky2)" d="M0 0h380v160H0z"/><circle cx="256" cy="65" r="36" fill="#ffecbd"/><path fill="#9764bd" d="M0 93Q60 25 148 78T380 40V160H0Z"/><path fill="#64398b" d="M0 104Q70 116 160 81T380 92V160H0Z"/><path fill="#391f56" d="M0 89q115 46 200 18t180-5v58H0z"/><path fill="#f9cdee" d="M217 108q-145 21-51 28t-59 24h132q47-17-40-25t18-27"/><path d="M105 41q10 0 15 8 5-8 15-8m7-12q7 0 10 6 4-6 10-6" fill="none" stroke="#492059" stroke-width="3"/><path fill="#fff3d6" d="M320 19q0 14 13 14-13 0-13 14 0-14-13-14 13 0 13-14m-22 26q0 8 8 8-8 0-8 8 0-8-8-8 8 0 8-8"/></svg><b>03</b></span><span class="desc"><strong data-i="trip"></strong><span><b data-i="sat"></b><span data-i="tripA"></span></span><span><b data-i="sun"></b><span data-i="tripB"></span></span><span class="pickbtn"><span data-i="choose"></span><span data-i="selectedOpt"></span></span></span></label></div><label class="neutral"><input type="radio" name="format" form="survey" id="pick3" value="other"><span data-i="yourIdea"></span></label></div>
+<div class="route" id="route" hidden><a href="#pesquisa" class="actionBtn" data-i="nextChoice"></a><a href="#cartao" data-i="storyLink" id="cardJump"></a></div>
+<details class="sources"><summary data-i="sourceTitle"></summary><p><a href="https://www.gmm-tv.com/news/3779/" target="_blank" rel="noopener noreferrer">Love Out Loud Fan Fest</a> · <span data-i="inspoStage"></span></p><p><a href="https://www.siamzone.com/board/view.php?sid=4451138" target="_blank" rel="noopener noreferrer">BossNoeul Sweet Time</a> · <span data-i="inspoTable"></span></p><p><a href="https://www.naewna.com/entertain/830550" target="_blank" rel="noopener noreferrer">I Saw You in My Dream</a> · <span data-i="inspoTrip"></span></p></details></section><section class="wrap idea" id="pesquisa"><figure class="portrait"><img id="crowd" src="fans.jpg" width="868" height="1140" alt="" loading="lazy"></figure>
 <div><div class="over" data-i="editorial"></div><h2 data-i="headline"></h2>
-<p data-i="pitch"></p><div class="pin"><label for="ideaText" data-i="labelIdea"></label><small id="limit">0 / 600</small></div>
-<textarea rows="4" maxlength="600" id="ideaText" aria-describedby="ideaGuide" autocomplete="off"></textarea>
-<p class="small" id="ideaGuide"></p>
-<div class="topicActions"><button type="button" class="actionBtn" id="ideaCopy" data-i="copyIdea" disabled></button><a id="goIdea" href="https://www.instagram.com/boatoatbrasil/" target="_blank" rel="noopener noreferrer" data-i="openInsta"></a></div>
-<output class="small" id="ideaInfo" aria-live="polite"></output></div></section>
-<section id="mapa" class="fanArea">
+<form id="survey" autocomplete="off" method="post"><p data-i="pitch"></p>
+<div class="recap"><strong id="recap"></strong><a href="#weekend" data-i="editChoice"></a></div>
+<div class="fields">
+<label class="full"><span data-i="residence"></span><select required id="residence"></select></label><label class="full"><span data-i="destination"></span><select required id="destination"></select></label>
+<label class="full" id="customCity" hidden><span data-i="cityInput"></span><input id="city" maxlength="72"></label>
+<label><span data-i="month"></span><select required id="month"></select></label><label><span data-i="altMonth"></span><select required id="altMonth"></select></label><label class="full"><span data-i="askSP"></span><small data-i="spHint"></small><select required id="askSP"></select></label>
+<div class="full"><b data-i="cash"></b><small data-i="cashHint"></small></div>
+<label><span data-i="money"></span><select required id="money"></select></label><label><span data-i="maxAmount"></span><input type="number" inputmode="numeric" min="0" step="1" max="999999999" id="amount"></label>
+<label class="full"><span data-i="pay"></span><select required id="pay"></select></label><label class="full"><span data-i="presale"></span><select required id="presale"></select></label>
+</div><div class="pin"><label for="ideaText" data-i="labelIdea"></label><small id="limit">0 / 600</small></div>
+<textarea rows="3" maxlength="600" id="ideaText" aria-describedby="ideaGuide" autocomplete="off"></textarea>
+<p class="small" id="ideaGuide" data-i="noPII"></p>
+<label class="agree"><input type="checkbox" id="agree" required><span data-i="agree"></span></label>
+<div class="topicActions"><button type="submit" id="submit" class="actionBtn" data-i="submit" disabled></button></div><output id="result" role="status" aria-live="polite"></output>
+</form><div id="donePanel" tabindex="-1" hidden><strong data-i="thanks"></strong><p data-i="success"></p><a class="actionBtn" href="#cartao" data-i="make"></a></div></div></section><section id="mapa" class="fanArea">
 <div class="wrap duo"><div class="mapPane"><svg id="region" viewBox="0 0 590 608" role="group" aria-labelledby="mapTitle"></svg>
 <small><a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> · 1:110m</small></div>
 <div><div class="over" data-i="network"></div><h2 data-i="mapTitle" id="mapTitle"></h2>
@@ -113,7 +162,7 @@ footer{gap:1rem;flex-wrap:wrap;font-size:.92rem;padding:2rem 0}.credit{font-size
 <p data-i="passBody"></p>
 <label for="nick" data-i="nick"></label><input type="text" id="nick" maxlength="30" autocomplete="off" spellcheck="false" dir="auto">
 <label for="origin" data-i="origin"></label><select id="origin"></select>
-<p class="small" data-i="private"></p>
+<label class="agree" id="passOpt" hidden><input type="checkbox" id="includeChoice" checked><span data-i="storyChoice"></span></label><p class="small" data-i="private"></p>
 <div class="actRow"><button class="actionBtn" id="saveStory" data-i="save" disabled></button><button class="actionBtn altBtn" id="sendStory" data-i="send" hidden></button></div>
 <button id="copyStory" class="small" hidden data-i="copyURL"></button><p class="small" data-i="hint"></p><output class="small cardTip" id="storyInfo" aria-live="polite"></output>
 </div>
@@ -125,12 +174,12 @@ footer{gap:1rem;flex-wrap:wrap;font-size:.92rem;padding:2rem 0}.credit{font-size
 <details><summary data-i="q3"></summary><p data-i="a3"></p></details>
 <details><summary data-i="q4"></summary><p data-i="a4"></p></details>
 </div></section>
-<div class="end"><h2 data-i="end"></h2><p data-i="ask"></p><a class="cta" target="_blank" rel="noopener noreferrer" data-i="action"></a><button id="share" class="share" data-i="share"></button><output id="feedback" aria-live="polite"></output></div></main>
+<div class="end"><h2 data-i="end"></h2><p data-i="ask"></p><a class="cta" href="#pesquisa" data-i="action"></a><button id="share" class="share" data-i="share"></button><output id="feedback" aria-live="polite"></output></div></main>
 <footer class="wrap"><span data-i="by"></span><div class="credit"><span data-i="credits"></span> · <a href="https://viewofthearts.com/2025/11/12/jib-dream-fanmeet-6-boat-and-oat-on-the-making-of-my-stubborn-and-working-together/" target="_blank" rel="noopener noreferrer">MFlow Entertainment / Jus in Bello</a> · <a href="https://www.thaipost.net/entertainment-news/787889/" target="_blank" rel="noopener noreferrer">Thai Post</a></div><a href="https://www.instagram.com/boatoatbrasil/" target="_blank" rel="noopener noreferrer">@boatoatbrasil</a></footer>
-<script src="config.js"></script>
+
 <script>
 const links={"form":"","site":"","lang":""};
-const API=window.BOATOAT_API||"";
+const API="https://boatoat-weekend-latam.talk-br-thai.workers.dev/";
 const copy={
 mapNav:["Mapa","Mapa","Map"],
 passNav:["Cartão de embarque","Pase de abordar","Boarding pass"],
@@ -142,12 +191,12 @@ countInfo:["O mapa cobre 24 países e territórios. De 1 a 4 respostas, mostramo
 pending:["Aguardando a abertura da pesquisa","La encuesta aún no está abierta","Survey not open yet"],
 noData:["Contagem indisponível no momento","Recuento no disponible por ahora","Counts currently unavailable"],
 entries:["respostas","respuestas","responses"],
-make:["Usar no meu cartão","Usar en mi pase","Use on my pass"],
+make:["Criar meu cartão","Crear mi pase","Create my pass"],
 passTitle:["Seu cartão de embarque","Tu pase de abordar","Your boarding pass"],
 passBody:["Crie uma lembrança personalizada para os Stories. O cartão é simbólico e não vale como ingresso.","Crea un recuerdo personalizado para tus historias. El pase es simbólico y no sirve como entrada.","Create a personal keepsake for Stories. This symbolic pass is not a ticket."],
 nick:["Nome ou apelido (opcional)","Nombre o apodo (opcional)","Name or nickname (optional)"],
 origin:["Embarcando de","Saliendo de","Flying from"],
-private:["O nome e a origem do cartão ficam só neste aparelho. Confira a imagem antes de compartilhar.","El nombre y el origen del pase se quedan en tu dispositivo. Revisa la imagen antes de compartirla.","Your pass name and origin stay on this device. Check the image before sharing."],
+private:["O apelido e a origem escolhidos aqui ficam neste aparelho. O cartão é independente da pesquisa. Confira a imagem antes de compartilhar.","El apodo y el origen elegidos aquí se quedan en tu dispositivo. El pase es independiente de la encuesta. Revisa la imagen antes de compartirla.","The nickname and origin you choose here stay on this device. The pass is separate from the survey. Review the image before sharing."],
 save:["Baixar PNG","Descargar PNG","Download PNG"],
 send:["Compartilhar cartão","Compartir pase","Share pass"],
 hint:["Stories • 1080 × 1920. Se o Instagram não aparecer, salve a imagem e abra os Stories pela galeria. Você também pode tocar e segurar a prévia.","Stories • 1080 × 1920. Si no aparece Instagram, guarda la imagen y súbela desde tu galería. También puedes mantener presionada la vista previa.","Stories • 1080 × 1920. If Instagram isn’t listed, save the image and add it to Stories from your gallery. You can also press and hold the preview."],
@@ -159,14 +208,12 @@ to:["DESTINO","DESTINO","DESTINATION"],
 destText:["América Latina","Latinoamérica","Latin America"],
 claim:["Eu quero BoatOat na América Latina!","¡Quiero a BoatOat en Latinoamérica!","I want BoatOat in Latin America!"],
 souvenir:["LEMBRANÇA DE FÃ • SEM VALOR DE INGRESSO","RECUERDO DE FANS • NO ES UNA ENTRADA","FAN KEEPSAKE • NOT A TICKET"],
-question:["Como você imagina esse encontro?","¿Cómo imaginas este encuentro?","How do you imagine this gathering?"],
-closed:["Pesquisa encerrada","Encuesta cerrada","Survey closed"],
 copyURL:["Copiar link para os Stories","Copiar enlace para Stories","Copy link for Stories"],
 copiedStory:["Link copiado. Cole no adesivo de link dos Stories.","Enlace copiado. Pégalo en el sticker de enlace de Stories.","Link copied. Paste it into the Stories link sticker."],
-concept:["Sugestões","Sugerencias","Ideas"],
+concept:["Experiências","Experiencias","Experiences"],
 faq:["Dúvidas frequentes","Preguntas frecuentes","Questions"],
 over:["THUR • América Latina","THUR • Latinoamérica","THUR • Latin America"],
-intro:["Se você pudesse criar um fim de semana com Boat e Oat, o que faria? A BoatOat Brasil quer ouvir as THURs de toda a América Latina.","Si pudieras crear un fin de semana con Boat y Oat, ¿qué harías? BoatOat Brasil quiere escuchar a las THURs de toda Latinoamérica.","If you could plan a weekend with Boat and Oat, what would you do? BoatOat Brasil wants to hear from THURs across Latin America."],
+intro:["Um show, um encontro à mesa ou uma viagem com Boat e Oat? Escolha o que mais combina com você e ajude a BoatOat Brasil a ouvir as THURs da América Latina.","¿Un concierto, una charla en un café o un viaje con Boat y Oat? Elige lo que más te gusta y ayuda a BoatOat Brasil a escuchar a las THURs de Latinoamérica.","A concert, a café conversation or a trip with Boat and Oat? Pick your favorite and help BoatOat Brasil hear from THURs across Latin America."],
 action:["Responder à pesquisa","Responder la encuesta","Take the survey"],
 notice:["Campanha independente de fãs. Ainda não há evento confirmado.","Iniciativa independiente de fans. Aún no hay un evento confirmado.","Independent fan initiative. No event has been confirmed."],
 q1:["E se eu não puder ir ao Brasil?","¿Y si no puedo viajar a Brasil?","What if I can’t travel to Brazil?"],
@@ -174,31 +221,90 @@ a1:["Você pode participar de qualquer lugar. Queremos saber qual cidade e qual 
 q2:["Já existe uma programação?","¿Ya hay un programa?","Is there a schedule yet?"],
 a2:["Ainda não. A proposta é ouvir as THURs antes de definir formato, local ou data. A campanha não vende ingressos nem oferece reservas.","Todavía no. Queremos escuchar a las THURs antes de definir el formato, el lugar o la fecha. La campaña no vende entradas ni ofrece reservas.","Not yet. We want to hear from THURs before deciding on a format, city or date. The campaign does not sell tickets or offer reservations."],
 q3:["Como posso participar?","¿Cómo puedo participar?","How can I take part?"],
-a3:["Você pode mandar uma sugestão pelo Instagram da BoatOat Brasil. Quando a pesquisa abrir, responda uma única vez, mesmo se receber o link de várias fanbases.","Puedes enviar tu sugerencia por Instagram a BoatOat Brasil. Cuando abra la encuesta, responde solo una vez aunque te llegue el enlace por varias fanbases.","You can send an idea to BoatOat Brasil on Instagram. When the survey opens, please respond just once, even if multiple fanbases share the link."],
+a3:["Escolha uma experiência e envie a pesquisa nesta página. Só o envio confirmado conta. O cartão para os Stories é opcional.","Elige una experiencia y envía la encuesta en esta página. Solo cuentan los envíos confirmados. El pase para Stories es opcional.","Pick an experience and submit the survey here. Only confirmed submissions count. The Stories pass is optional."],
 q4:["O que acontece com as respostas?","¿Qué harán con las respuestas?","What happens to the responses?"],
-a4:["A equipe vai reunir as ideias por tema e analisar as preferências de cidade, mês e orçamento. O mapa mostra apenas respostas da pesquisa. Mensagens do Instagram ficam de fora da contagem.","El equipo agrupará las ideas por tema y analizará las preferencias de ciudad, mes y presupuesto. El mapa solo cuenta respuestas a la encuesta. Los mensajes de Instagram no se suman.","The team will group ideas by theme and review city, month and budget preferences. The map counts only survey responses. Instagram messages are excluded."],
+a4:["A BoatOat Brasil analisa as respostas e compartilha resultados agrupados com a Sam Entretenimento. O mapa mostra a participação por país ou território. Guardamos um código aleatório no navegador para evitar envios repetidos. Dúvidas? Fale com @boatoatbrasil.","BoatOat Brasil analiza las respuestas y comparte resultados agrupados con Sam Entretenimento. El mapa muestra la participación por país o territorio. Guardamos un código aleatorio en tu navegador para evitar duplicados. ¿Dudas? Escribe a @boatoatbrasil.","BoatOat Brasil analyzes responses and shares aggregate results with Sam Entretenimento. The map shows participation by country or territory. A random code in your browser helps prevent repeat entries. Questions? Contact @boatoatbrasil."],
 end:["Convide outras THURs","Invita a otras THURs","Invite more THURs"],
 ask:["Compartilhe a campanha com quem você gostaria de ter ao seu lado nesse encontro.","Comparte la campaña con quien te gustaría tener a tu lado en ese encuentro.","Share the campaign with someone you’d love to have by your side."],
 by:["Uma iniciativa da BoatOat Brasil","Una iniciativa de BoatOat Brasil","A BoatOat Brasil initiative"],
 share:["Compartilhar campanha","Compartir campaña","Share campaign"],
 copied:["Link copiado!","¡Enlace copiado!","Link copied!"],
 alt:["Boat Yongyut e Oat Pasakorn em um retrato de estúdio.","Boat Yongyut y Oat Pasakorn en un retrato de estudio.","Studio portrait of Boat Yongyut and Oat Pasakorn."],
-suggest:["Compartilhar minha ideia","Compartir mi idea","Share my idea"],
-editorial:["Sua ideia","Tu idea","Your idea"],
-headline:["O que você gostaria de viver com eles?","¿Qué te gustaría vivir con ellos?","What would you love to do together?"],
-pitch:["O formato está em aberto. Descreva um momento que gostaria de compartilhar com Boat e Oat e conte por que ele seria especial para você.","El formato está abierto. Describe un momento que te gustaría compartir con Boat y Oat y cuéntanos por qué sería especial para ti.","The format is open. Describe a moment you’d like to share with Boat and Oat and tell us why it would matter to you."],
-labelIdea:["Minha sugestão","Mi sugerencia","My suggestion"],
-placeIdea:["Eu adoraria que…","Me encantaría que…","I’d love to…"],
-copyIdea:["Copiar sugestão","Copiar sugerencia","Copy suggestion"],
-pasteIdea:["O texto fica no seu aparelho. Copie a ideia, abra o Instagram da fanbase e cole a mensagem no Direct. O envio é feito por você.","El texto queda en tu dispositivo. Copia la idea, abre el Instagram de la fanbase y pega el mensaje en el chat. Tú decides cuándo enviarlo.","The text stays on your device. Copy it, open the fanbase’s Instagram and paste it in a direct message. You send it yourself."],
-pasteForm:["Copie a sugestão e cole no campo aberto da pesquisa. Não inclua dados pessoais.","Copia tu sugerencia y pégala en el campo abierto de la encuesta. No incluyas datos personales.","Copy your idea and paste it into the survey’s open question. Please leave out personal details."],
-openInsta:["Abrir Instagram","Abrir Instagram","Open Instagram"],
-okIdea:["Copiado. Falta colar e enviar pelo Direct.","Copiado. Falta pegar y enviar por mensaje directo.","Copied. Paste and send it in a direct message."],
-okForm:["Copiado. Cole sua ideia no formulário e envie a resposta.","Copiado. Pega tu idea en el formulario y envía tu respuesta.","Copied. Paste your idea into the form and submit it."],
-copyFail:["Texto selecionado. Use a opção Copiar do seu aparelho.","Texto seleccionado. Usa la opción Copiar de tu dispositivo.","Text selected. Choose Copy on your device."],
+suggest:["Escolher meu fim de semana","Elegir mi fin de semana","Choose my weekend"],
+editorial:["Pesquisa de interesse","Encuesta de interés","Fan survey"],
+headline:["Você viria?","¿Vendrías?","Would you come?"],
+pitch:["Pense no fim de semana que escolheu. Responda uma vez, por você, mesmo se a viagem estiver fora do seu orçamento.","Piensa en el fin de semana que elegiste. Responde una vez por ti, aunque el viaje no esté dentro de tu presupuesto.","Think about the weekend you picked. Answer once for yourself, even if the trip is outside your budget."],
+labelIdea:["O que tornaria esse encontro especial? (opcional)","¿Qué haría especial este encuentro? (opcional)","What would make this special? (optional)"],
+placeIdea:["Para mim, seria especial se…","Para mí, sería especial si…","I’d love it if…"],
 crowdAlt:["Boat e Oat tiram uma selfie com os fãs.","Boat y Oat se toman una selfie con sus fans.","Boat and Oat take a selfie with fans."],
-mapWait:["Escolha seu país ou território para personalizar o cartão. As cores do mapa mostrarão a participação de cada região quando a pesquisa abrir.","Elige tu país o territorio para personalizar el pase. Los colores mostrarán la participación de cada región cuando se abra la encuesta.","Choose your country or territory to personalize your pass. The colors will show regional participation when the survey opens."],
-credits:["Fotografias","Fotografías","Photography"]};
+mapWait:["O mapa ainda não carregou os dados. Você pode escolher um lugar para seu cartão.","El mapa aún no ha cargado los datos. Puedes elegir un lugar para tu pase.","Map data hasn’t loaded yet. You can still choose a place for your pass."],
+credits:["Fotografias","Fotografías","Photography"],
+inspiration:["Da Tailândia para a América Latina","De Tailandia a Latinoamérica","From Thailand to Latin America"],
+titleChoice:["Qual seria o seu fim de semana?","¿Cómo sería tu fin de semana?","Which weekend would you choose?"],
+infoChoice:["Escolha uma das três ideias ou sugira a sua. Os exemplos de sábado e domingo são possibilidades. Nenhuma atividade está confirmada.","Elige una de las tres ideas o propón la tuya. Los planes del sábado y domingo son ejemplos. Ninguna actividad está confirmada.","Pick one of three ideas or suggest your own. These Saturday and Sunday plans are examples. No activities have been confirmed."],
+stage:["Show e histórias de bastidores","Concierto y anécdotas de rodaje","Concert & backstage stories"],
+table:["Café com BoatOat","Café con BoatOat","Coffee with BoatOat"],
+trip:["Viagem com as THURs","Viaje con las THURs","THURs getaway"],
+stageA:["A plateia escolhe uma música para o show de Boat e Oat e canta junto com a dupla.","El público elige una canción para el concierto y la canta con Boat y Oat.","Fans pick a song for Boat and Oat’s concert and sing along with the duo."],
+stageB:["Os dois contam histórias das gravações e recriam uma cena escolhida pelas THURs.","Los dos cuentan anécdotas del rodaje y recrean una escena elegida por las THURs.","The duo share stories from filming and revisit a scene chosen by THURs."],
+tableA:["Num café reservado para um grupo menor, as mesas trocam perguntas e histórias com a dupla.","En un café reservado para un grupo pequeño, cada mesa comparte preguntas e historias con el dúo.","At a small café gathering, each table shares stories and questions with the duo."],
+tableB:["Um brunch com jogos de perguntas e uma foto coletiva para guardar de lembrança.","Un brunch con juegos de preguntas y una foto grupal de recuerdo.","A brunch with trivia games and a group photo to remember the weekend."],
+tripA:["O grupo conhece um destino perto da cidade e cria chaveiros com a dupla numa oficina local.","El grupo explora un destino cercano y crea llaveros con el dúo en un taller local.","Explore a nearby destination and make keychains with the duo in a local workshop."],
+tripB:["Depois de uma noite na região, as THURs e os meninos fazem um passeio fotográfico ao ar livre.","Tras pasar una noche en la zona, las THURs y los chicos salen a tomar fotos al aire libre.","After an overnight stay in the area, THURs join Boat and Oat for an outdoor photo walk."],
+sat:["Sábado","Sábado","Saturday"],
+sun:["Domingo","Domingo","Sunday"],
+choose:["Escolher esta ideia","Elegir esta idea","Choose this idea"],
+selectedOpt:["Minha escolha","Mi elección","My choice"],
+yourIdea:["Tenho outra ideia ou ainda não decidi","Tengo otra idea o aún no lo sé","I have another idea or I’m undecided"],
+chosen:["Minha preferência","Mi preferencia","My preference"],
+nextChoice:["Continuar na pesquisa","Continuar a la encuesta","Continue to survey"],
+storyLink:["Ver no meu cartão","Ver en mi pase","See on my pass"],
+sourceTitle:["O que inspirou as três propostas?","¿Qué inspiró las tres propuestas?","What inspired these ideas?"],
+inspoStage:["O festival da GMMTV reuniu duplas em dois dias de apresentações na Tailândia.","El festival de GMMTV reunió a varias parejas en dos días de presentaciones en Tailandia.","GMMTV brought acting pairs together for two days of performances in Thailand."],
+inspoTable:["Na viagem de BossNoeul a Khao Yai, os fãs puderam tirar fotos em um café e conversar com os atores.","En el viaje de BossNoeul a Khao Yai, los fans pudieron tomarse fotos en un café y hablar con los actores.","On BossNoeul’s trip to Khao Yai, fans had photos at a café and talked with the actors."],
+inspoTrip:["Em Ratchaburi, Putter e Ryu passaram dois dias com fãs, com uma oficina de chaveiros e passeios pela região.","En Ratchaburi, Putter y Ryu pasaron dos días con fans, en un taller de llaveros y paseos por la región.","In Ratchaburi, Putter and Ryu joined fans for two days of local outings and a keychain workshop."],
+storyChoice:["Incluir minha escolha no cartão","Incluir mi elección en el pase","Show my choice on my pass"],
+chooseFirst:["Escolha uma opção acima para continuar","Elige una opción arriba para continuar","Pick an option above to continue"],
+editChoice:["Rever experiências","Revisar experiencias","Review experiences"],
+residence:["Onde você mora?","¿Dónde vives?","Where do you live?"],
+destination:["Cidade preferida para o evento","Ciudad preferida para el evento","Preferred host city"],
+cityInput:["Qual cidade e país?","¿Qué ciudad y país?","Which city and country?"],
+another:["Outra cidade","Otra ciudad","Another city"],
+month:["Melhor mês para participar","Mejor mes para asistir","Best month to attend"],
+altMonth:["Segundo mês possível","Segundo mes posible","Alternative month"],
+optional:["Sem alternativa","Sin alternativa","No alternative"],
+unsure:["Ainda não sei","Aún no lo sé","I’m not sure yet"],
+anyMonth:["Qualquer mês","Cualquier mes","Any month"],
+askSP:["Se fosse em São Paulo, você conseguiria ir?","Si fuera en São Paulo, ¿podrías ir?","Could you attend in São Paulo?"],
+spHint:["Considere a viagem e a hospedagem. A sede continua em aberto.","Considera el viaje y el alojamiento. La sede sigue abierta.","Factor in travel and accommodation. The host city is still open."],
+yesSP:["Sim, moro na região","Sí, vivo en la zona","Yes, I live nearby"],
+travelSP:["Sim, poderia viajar","Sí, podría viajar","Yes, I could travel"],
+maybeSP:["Depende dos custos ou da data","Depende del costo o la fecha","It depends on costs or dates"],
+noSP:["Não conseguiria ir","No podría asistir","I couldn’t attend"],
+cash:["Quanto você pagaria, no máximo, pelo ingresso para os dois dias?","¿Cuánto pagarías como máximo por la entrada para los dos días?","What’s the most you’d pay for a two-day ticket?"],
+cashHint:["Valor individual com taxas, sem viagem, hospedagem ou alimentação. Use números inteiros. Digite 0 se não compraria ou deixe em branco se ainda não sabe.","Importe individual con cargos, sin viaje, alojamiento ni comidas. Usa números enteros. Escribe 0 si no comprarías o deja en blanco si no lo sabes.","Per person including fees, excluding travel, lodging and meals. Use whole numbers. Enter 0 if you wouldn’t buy or leave blank if unsure."],
+money:["Moeda","Moneda","Currency"],
+maxAmount:["Valor máximo","Importe máximo","Maximum amount"],
+pay:["Como você poderia pagar?","¿Cómo podrías pagar?","How could you pay?"],
+upfront:["À vista","En un pago","In full"],
+instal:["Só com parcelamento","Solo en cuotas","Only in installments"],
+either:["À vista ou parcelado","En un pago o en cuotas","Either"],
+noBuy:["Não compraria","No compraría","I wouldn’t buy"],
+presale:["Na sua cidade preferida, no mês e preço indicados, você compraria nas primeiras 48 horas da pré-venda?","En tu ciudad preferida, en el mes y al precio indicados, ¿comprarías en las primeras 48 horas de preventa?","In your preferred city, in your chosen month and at your stated price, would you buy within 48 hours of presale?"],
+sure:["Com certeza","Con seguridad","Definitely"],
+likely:["Provavelmente sim","Probablemente sí","Probably yes"],
+unlikely:["Provavelmente não","Probablemente no","Probably not"],
+never:["Com certeza não","Definitivamente no","Definitely not"],
+noPII:["Pode misturar as propostas ou criar outra. Não inclua nomes, contatos ou dados pessoais.","Puedes combinar propuestas o crear otra. No incluyas nombres, contactos ni datos personales.","Feel free to mix ideas or suggest another. Leave out names, contact information and personal details."],
+placeholder:["Selecione","Elige","Select"],
+agree:["Concordo que a BoatOat Brasil guarde minha resposta para estudar a demanda e apresente resultados agrupados à Sam Entretenimento. Entendo que a pesquisa não reserva ingressos.","Acepto que BoatOat Brasil guarde mi respuesta para estudiar la demanda y presente resultados agrupados a Sam Entretenimento. Entiendo que la encuesta no reserva entradas.","I agree to BoatOat Brasil storing my response to study demand and presenting aggregate results to Sam Entretenimento. I understand the survey does not reserve tickets."],
+submit:["Enviar minha resposta","Enviar mi respuesta","Submit my response"],
+sending:["Enviando…","Enviando…","Sending…"],
+thanks:["Resposta registrada. Obrigada por participar!","¡Respuesta registrada! Gracias por participar.","Response recorded. Thank you!"],
+success:["Sua participação já conta na pesquisa. Agora você pode criar seu cartão para os Stories.","Tu participación ya cuenta en la encuesta. Ahora puedes crear tu pase para Stories.","Your response is included. You can now make your Stories pass."],
+retry:["Não foi possível confirmar o envio. Confira sua conexão e tente novamente.","No se pudo confirmar el envío. Verifica tu conexión e inténtalo de nuevo.","We couldn’t confirm your response. Check your connection and try again."],
+checkCash:["Confira o orçamento e o pagamento. Se você não compraria, marque “Com certeza não” na pré-venda.","Revisa el presupuesto y el pago. Si no comprarías, elige “Definitivamente no” en preventa.","Check your budget and payment. If you wouldn’t buy, select “Definitely not” for presale."],
+checkMonth:["Escolha dois meses diferentes ou deixe sem alternativa.","Elige dos meses distintos o deja la segunda opción vacía.","Choose two different months or skip the alternative."]};
 const langs=['pt','es','en'];
 let i=0;
 const byId=id=>document.getElementById(id);
@@ -208,25 +314,81 @@ function render(lang){
  document.querySelectorAll('[data-lang]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.lang===langs[i])));
  byId('art').alt=copy.alt[i];byId('feedback').textContent='';
  byId("crowd").alt=copy.crowdAlt[i];byId("ideaText").placeholder=copy.placeIdea[i];
- byId("ideaGuide").textContent=links.form?copy.pasteForm[i]:copy.pasteIdea[i];
- byId("goIdea").textContent=links.form?copy.action[i]:copy.openInsta[i];
- byId("goIdea").href=links.form||"https://www.instagram.com/boatoatbrasil/";
- byId("ideaInfo").textContent="";
- languageExtras();
+ surveyLabels();languageExtras();
  byId('share').hidden=!links.site;
- document.querySelectorAll('.cta').forEach(el=>{el.hidden=!links.form;if(links.form){el.href=links.form;el.target="_blank";el.removeAttribute("aria-disabled")}else{el.removeAttribute("href")}});
 }
-byId("ideaText").oninput=()=>{
- const s=byId("ideaText").value;
- byId("limit").textContent=s.length+" / 600";
- byId("ideaCopy").disabled=!s.trim();
- byId("ideaInfo").textContent="";
-};
-byId("ideaCopy").onclick=async()=>{
- const field=byId("ideaText");
- if(!field.value.trim())return;
- try{await navigator.clipboard.writeText(field.value.trim());byId("ideaInfo").textContent=tr(links.form?"okForm":"okIdea")}
- catch{field.focus();field.select();byId("ideaInfo").textContent=tr("copyFail")}
+const schema={"places":["São Paulo","Rio de Janeiro","Belo Horizonte","Brasília","Curitiba","Porto Alegre","Recife","Salvador","Fortaleza","Buenos Aires","Bogotá","Ciudad de México","Guadalajara","Lima","Montevideo","Quito","Santiago","Asunción","San José (CR)","Panamá","Santo Domingo","La Paz","Caracas","San Juan (PR)"],"money":["BRL","USD","ARS","BOB","CLP","COP","CRC","DOP","EUR","GTQ","HNL","MXN","NIO","PEN","PYG","UYU","VES"],"areas":null,"formats":["stage","table","trip","other"],"months":["1","2","3","4","5","6","7","8","9","10","11","12"],"pay":["upfront","instal","either","unsure","noBuy"],"askSP":["yesSP","travelSP","maybeSP","noSP"],"presale":["sure","likely","unsure","unlikely","never"]};
+function problem(r){
+ if(!r||!schema.formats.includes(r.format))return "chooseFirst";
+ if(!schema.areas.includes(r.residence)||![...schema.places,'another'].includes(r.destination)||typeof r.city!=="string"||r.city.length>72||(r.destination==="another"?!r.city.trim():r.city!==""))return "retry";
+ if(![...schema.months,"anyMonth","unsure"].includes(r.month)||![...schema.months,"optional"].includes(r.altMonth)||r.month===r.altMonth)return "checkMonth";
+ if(!schema.money.includes(r.money)||!(r.amount===null||Number.isSafeInteger(r.amount)&&r.amount>=0&&r.amount<=999999999)||!schema.pay.includes(r.pay)||!schema.presale.includes(r.presale))return "checkCash";
+ if(((r.amount===0||r.pay==="noBuy")&&r.presale!=="never")||(r.amount>0&&r.pay==="noBuy"))return "checkCash";
+ if(!schema.askSP.includes(r.askSP)||!["pt","es","en"].includes(r.lang)||r.agree!==true||typeof r.idea!=="string"||r.idea.length>600||typeof r.id!=="string"||!/^[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}$/.test(r.id))return "retry";
+ return "";
+}
+const picks=schema.formats.map((_,k)=>byId("pick"+k));
+const choice=()=>picks.find(p=>p.checked)?.value||"";
+const passLabel=()=>choice()&&choice()!=="other"&&byId("includeChoice").checked?tr(choice()):"";
+let sending=false,finished=false,receipt="";
+const receiptKey="boatoat.latam.survey.1";
+try{receipt=localStorage.getItem(receiptKey)||"";finished=!!receipt&&localStorage.getItem(receiptKey+".sent")===receipt}catch{}
+function chooseWeekend(){
+ const fmt=choice();
+ byId("recap").textContent=fmt?(fmt==="other"?tr("yourIdea"):tr("chosen")+" · "+tr(fmt)):tr("chooseFirst");
+ byId("route").hidden=!fmt;byId("cardJump").hidden=!fmt||fmt==="other";
+ byId("passOpt").hidden=!fmt||fmt==="other";
+ byId("result").textContent="";
+}
+picks.forEach(p=>p.onchange=()=>{chooseWeekend();drawStory()});
+byId("includeChoice").onchange=drawStory;
+function cityCheck(){
+ const show=byId("destination").value==="another";byId("customCity").hidden=!show;byId("city").required=show;
+}
+byId("destination").onchange=cityCheck;
+function surveyLabels(){
+ schema.areas=areas;
+ const entries=(id,values,defaultVal="",label=tr)=>{
+ const e=byId(id),previous=e.value||defaultVal;
+ e.replaceChildren();if(!defaultVal)e.add(new Option(tr("placeholder"),""));
+ values.forEach(v=>e.add(new Option(label(v),v)));e.value=previous;
+ };
+ entries("residence",areas.slice().sort((a,b)=>areaName(a).localeCompare(areaName(b),langs[i])),"",areaName);
+ entries("destination",[...schema.places.slice().sort((a,b)=>a.localeCompare(b,langs[i])),"another"],"",v=>v==="another"?tr(v):v);
+ cityCheck();
+ const monthName=v=>Number(v)?new Intl.DateTimeFormat(langs[i],{month:"long"}).format(new Date(2027,Number(v)-1,10)):tr(v);
+ entries("month",[...schema.months,"anyMonth","unsure"],"",monthName);
+ entries("altMonth",["optional",...schema.months],"optional",monthName);
+ entries("money",schema.money,"",v=>v);
+ for(const id of ["pay","askSP","presale"])entries(id,schema[id]);
+ chooseWeekend();byId("survey").hidden=finished;byId("donePanel").hidden=!finished;
+ byId("submit").disabled=sending||finished||!API;
+ byId("submit").textContent=tr(sending?"sending":"submit");
+ if(!API)byId("result").textContent=tr("pending");
+}
+byId("ideaText").oninput=()=>{byId("limit").textContent=byId("ideaText").value.length+" / 600"};
+byId("survey").onsubmit=async event=>{
+ event.preventDefault();
+ if(finished||sending||!API)return;
+ const val=k=>byId(k).value.trim(),msg=byId("result");
+ try{
+ if(!receipt)receipt=crypto.randomUUID();
+ try{localStorage.setItem(receiptKey,receipt)}catch{}
+ const r={id:receipt,lang:langs[i],format:choice(),residence:val("residence"),destination:val("destination"),city:val("destination")==="another"?val("city"):"",month:val("month"),altMonth:val("altMonth"),money:val("money"),amount:val("amount")===""?null:Number(val("amount")),pay:val("pay"),presale:val("presale"),askSP:val("askSP"),idea:val("ideaText"),agree:byId("agree").checked};
+ const err=problem(r);
+ if(err){msg.textContent=tr(err);return}
+ sending=true;byId("submit").disabled=true;byId("submit").textContent=tr("sending");msg.textContent="";
+ const res=await fetch(API,{method:"POST",referrerPolicy:"no-referrer",credentials:"omit",body:JSON.stringify(r),headers:{"Content-Type":"text/plain;charset=UTF-8"},signal:AbortSignal.timeout(25000)});
+ if(!res.ok)throw Error();
+ const answer=await res.json();
+ if(answer.ok!==true||answer.id!==receipt)throw Error();
+ finished=true;
+ try{localStorage.setItem(receiptKey+".sent",receipt)}catch{}
+ byId("survey").hidden=true;byId("donePanel").hidden=false;byId("donePanel").focus();
+ if(regionCodes.includes(r.residence))selectArea(r.residence);
+ originCode=r.residence;byId("origin").value=originCode;drawStory();refreshMap();
+ }catch{msg.textContent=tr("retry")}
+ finally{sending=false;byId("submit").disabled=finished;byId("submit").textContent=tr("submit")}
 };
 document.querySelectorAll('[data-lang]').forEach(el=>el.onclick=()=>render(el.dataset.lang));
 byId('share').onclick=async()=>{
@@ -286,20 +448,14 @@ function setPublic(data){
  const values=data?.counts;
  counts=Array.isArray(values)&&values.length===regions.length&&values.every(n=>Number.isSafeInteger(n)&&(n===-1||n===0||n>=5))?values:null;
  statusMap=data?.state==="pending"?"pending":"noData";
- links.form=/^https:\/\/docs\.google\.com\/forms\/d\/(e\/)?[a-zA-Z0-9_-]+\/viewform(?:\?.*)?$/.test(data?.form||"")?data.form:"";
- links.state=data?.state;
- render(langs[i]);
+ selectArea(selected);
 }
 let busy=false;
 async function refreshMap(){
  if(busy||document.hidden)return;
  busy=true;
  try{
-  if(typeof google!=="undefined"&&google.script?.run){
-   const data=await new Promise((ok,bad)=>google.script.run.withSuccessHandler(ok).withFailureHandler(bad).mapaPublico());
-   setPublic(data);
-  }else if(API){
-   const r=await fetch(API+"?data=1",{credentials:"omit",referrerPolicy:"no-referrer",cache:"no-store"});
+  if(API){   const r=await fetch(API+"?data=1",{credentials:"omit",referrerPolicy:"no-referrer",cache:"no-store"});
    if(!r.ok)throw Error();setPublic(await r.json());
   }
  }catch(e){statusMap="noData";selectArea(selected)}
@@ -330,7 +486,7 @@ function drawStory(){
  textAt("♥  LATAM",962,270,33,200,"#dcb5f9","DM Sans",800,"right");
  textAt("BoatOat Weekend",540,419,96,872,ink,"Bodoni Moda",600);
  g.save();rounded(100,497,880,539,22);g.clip();g.drawImage(img,100,497,880,539);g.restore();
- textAt("THUR    /    LATAM",540,1080,26,835,violet,"DM Sans",800);
+ textAt(passLabel()?tr("chosen")+"  ·  "+passLabel():"THUR    /    LATAM",540,1080,31,835,violet,"DM Sans",800);
  textAt(tr("passenger"),125,1150,28,800,magenta,"DM Sans",800,"left");
  textAt(nick,125,1218,68,830,ink,"DM Sans",800,"left");
  g.strokeStyle="#bfaadb";g.lineWidth=3;g.beginPath();g.moveTo(125,1285);g.lineTo(955,1285);g.stroke();
@@ -350,7 +506,7 @@ function drawStory(){
    if(curr!==job)return;
    if(!blob){info.textContent=tr("fail");return}
    artBlob=blob;
-   const old=cardURL;cardURL=URL.createObjectURL(blob);preview.src=cardURL;preview.alt=tr("passTitle")+" • "+nick+" • "+areaName(originCode);
+   const old=cardURL;cardURL=URL.createObjectURL(blob);preview.src=cardURL;preview.alt=tr("passTitle")+" • "+nick+" • "+areaName(originCode)+" • "+passLabel();
    if(old)URL.revokeObjectURL(old);
    dl.disabled=false;
    try{share.hidden=!(navigator.share&&navigator.canShare&&navigator.canShare({files:[storyFile()]}))}catch{share.hidden=true}
@@ -380,8 +536,8 @@ const params=new URLSearchParams(location.search);
 const userLang=params.get("lang")||links.lang||navigator.language.slice(0,2).toLowerCase();
 render(userLang);
 if(document.fonts)document.fonts.ready.then(drawStory);
-if(links.counts) setPublic(links);
-if(API || typeof google!=="undefined"){
+
+if(API){
  refreshMap();setInterval(refreshMap,300000);
  document.addEventListener("visibilitychange",()=>{if(!document.hidden)refreshMap()});
 }
