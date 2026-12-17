@@ -12,7 +12,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%23532bae'/%3E%3Cpath d='M32 49 14 31C3 14 24 8 32 23 40 8 61 14 50 31Z' fill='%23b47ede'/%3E%3C/svg%3E">
 <meta name="description" content="Pesquisa da BoatOat Brasil com fãs da América Latina sobre um possível fim de semana com Boat e Oat na cidade de São Paulo.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=Bodoni+Moda:wght@500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=Bodoni+Moda:ital,wght@0,500;0,600;1,500&display=swap">
 <style>
 *{box-sizing:border-box}
 :root{--purple:#b47ede;--ink:#22152f;--violet:#652e8f;--paper:#fff;--soft:#f6f0fb}
@@ -114,37 +114,128 @@ footer{gap:1rem;flex-wrap:wrap;font-size:.92rem;padding:2rem 0}.credit{font-size
 #donePanel:focus{outline-color:var(--violet)}
 @media(max-width:920px){.three{grid-template-columns:1fr;max-width:40rem;margin:auto}.proposal{display:grid;grid-template-columns:30% 1fr}.visual{background:#432456;overflow:hidden}.visual svg{position:absolute;height:100%;width:auto;left:50%;transform:translateX(-50%)}.proposal input{left:1.35rem;top:3.65rem}.desc{gap:.8rem}.choices{max-width:40rem}#pesquisa{display:block;max-width:40rem}#pesquisa figure{position:static;margin-bottom:2rem}#pesquisa figure img{display:block;width:100%;max-height:24rem;object-fit:cover;object-position:center 34%}}
 @media(max-width:610px){.proposal{display:flex}.visual svg{position:static;width:100%;height:auto;transform:none}.proposal input{left:auto;top:1rem}.fields{grid-template-columns:minmax(0,1fr)}.neutral{flex-wrap:nowrap;text-align:left}.route{gap:.85rem}.desc{padding:1.2rem}.three{gap:1.65rem}#survey .actionBtn{width:100%}}
-.duo .agree input{padding:0;appearance:auto}.proposal .desc strong{font-family:"DM Sans",sans-serif;font-weight:750;font-size:clamp(1.33rem,1.95vw,1.8rem)}.intro .fanNav{flex-wrap:wrap}#pesquisa .small{margin-top:.3rem}@media(min-width:921px) and (max-width:1010px){#pesquisa figure{position:static}}</style>
+.duo .agree input{padding:0;appearance:auto}.proposal .desc strong{font-family:"DM Sans",sans-serif;font-weight:750;font-size:clamp(1.33rem,1.95vw,1.8rem)}.intro .fanNav{flex-wrap:wrap}#pesquisa .small{margin-top:.3rem}@media(min-width:921px) and (max-width:1010px){#pesquisa figure{position:static}}
+:root{--ink:#241437;--violet:#613294;--paper:#fffdff;--soft:#f3ecfc;--plum:#231435;--lilac:#ead3ff}
+header.wrap{min-height:74px}.tools a{font-weight:650}
+.hero{background:radial-gradient(ellipse at 25% 100%,#532984,transparent 48%),linear-gradient(118deg,#1f1134 30%,#8465a7 63%,#ded4ee);isolation:isolate;display:block}
+.photo{position:absolute;inset:0 0 0 34%;background:transparent;mask-image:linear-gradient(90deg,transparent 0,#000 27%)}
+.photo img{object-position:49% 24%}
+.photo:after{background:linear-gradient(0deg,#210d41ad,transparent 45%),linear-gradient(102deg,#572a965b,transparent 38%)}
+.intro{width:min(88%,1250px);margin:auto;padding:clamp(4.5rem,6.2vw,7rem) 0;position:relative;background:none;z-index:2;align-items:flex-start}
+.intro .over{display:flex;align-items:center;gap:1rem;font-size:.77rem;color:#f1ddff;letter-spacing:.26em;font-weight:700}
+.intro .over:before,.intro .over:after{content:"";height:1px;width:2.5rem;background:currentColor;opacity:.68}
+.intro .over:before{width:1.45rem}
+.hero h1{font:900 clamp(5.2rem,9.9vw,9.7rem)/.83 "DM Sans",sans-serif;letter-spacing:-.077em;text-align:left;margin:1.8rem 0 0;padding:0 0 0 0;position:relative;isolation:isolate}
+.hero h1 span{display:block;font:italic 500 .876em/.96 "Bodoni Moda",Georgia,serif;letter-spacing:-.077em;color:#eccfff;transform:rotate(-3deg);transform-origin:0 55%;margin:.12em 0 0 .2em;text-shadow:0 3px 18px #1f103124}
+.hero h1 small{position:absolute;right:-.5em;bottom:-.38em;font:800 clamp(.68rem,1vw,1rem)/1.1 "DM Sans",sans-serif;letter-spacing:.32em;color:#fff;display:flex;align-items:center;gap:.55rem}
+.hero h1 small:before{content:"";height:1px;width:2.2rem;background:currentColor}
+.hero h1 svg{position:absolute;width:14%;right:-.45em;top:-.25em;color:#f7deff}
+.intro p{font-size:clamp(1.04rem,1.33vw,1.3rem);max-width:min(36vw,26em);margin:2.4rem 0 1.4rem;color:white;text-wrap:pretty;line-height:1.52}
+.fanNav .primary{background:#e5c3ff;color:#251040;padding:1rem 1.65rem;gap:1.45rem;box-shadow:0 7px 26px #20122c38;transition:transform .22s,background .22s}
+.primary:after,#nextPage:after,#routeNext:after{content:"→";font-size:1.38rem;line-height:.8;font-weight:400;margin-left:1rem;vertical-align:-1px}.primary:after{margin:0;transform:rotate(90deg)}
+.primary:hover{background:#fff;transform:translateY(-2px)}.notice{max-width:38vw;color:#efe5ff;font-size:.83rem;margin-top:1rem}
+.airline{position:absolute;z-index:1;right:0;bottom:0;width:52%;opacity:.95;pointer-events:none}
+.choices{padding-top:clamp(3.75rem,6vw,6.8rem);scroll-margin-top:-1rem}
+.choices h2,.idea h2,.duo h2,.faq h2,.end h2{font-weight:750;letter-spacing:-.06em;line-height:1.03}
+.choices>.over,.duo .over,.idea .over{font-size:.77rem;letter-spacing:.17em}
+.choices>p{font-size:1.05rem;max-width:38rem;margin:1.18rem auto 2.4rem;text-wrap:pretty}
+.proposal{border-radius:1.25rem;box-shadow:0 8px 40px #41165d0d}
+.proposal:has(input:checked){background:#f9f4ff;box-shadow:0 0 0 2px #773aa8,0 12px 32px #52217e1f}
+.desc{gap:1.05rem}.desc strong{letter-spacing:-.045em}
+.desc>span:not(.pickbtn){border-top:1px solid #e7dff0;padding-top:.9rem}
+.visual b{border:1px solid #ffffff88;color:white;background:#321647a6}
+.pickbtn{font-size:.96rem}.neutral{margin:2rem auto;gap:.6rem}
+.sources{font-size:.94rem}.sources summary{font-size:1rem}
+.route{position:sticky;bottom:1rem;z-index:4;margin:1rem auto;max-width:36rem;background:white;border-radius:3rem;box-shadow:0 4px 42px #2d145126;border:1px solid #e0d0ec;padding:.6rem 1rem}
+#pesquisa{position:relative;isolation:isolate;align-items:center;padding:4.5rem 0;margin:2rem auto 0;scroll-margin:0}
+#pesquisa:before{position:absolute;content:"";inset:0 calc((100% - 100vw)/2);background:linear-gradient(145deg,#2c163d,#502471);z-index:-1}
+body{overflow-x:clip}
+#pesquisa figure{position:relative;top:0}
+#pesquisa figure img{border-radius:1.2rem;aspect-ratio:4/5}
+.surveyBody{background:#fff;border-radius:1.4rem;padding:clamp(1.4rem,3vw,2.5rem);box-shadow:0 15px 55px #10092016;min-width:0}
+#pesquisa h2{font-size:clamp(2rem,3vw,2.8rem)}
+#survey .recap{font-size:.91rem;display:flex;align-items:center;justify-content:space-between;gap:.85rem;padding:.82rem 1rem;line-height:1.42}
+#survey .recap a{font-size:.85rem;font-weight:600}
+#survey .meter{height:5px;border-radius:6px;background:#ede2f8}
+#meterFill{display:block;border-radius:6px;height:100%;background:#9451c4;transition:width .25s}
+.stepLine{display:flex;align-items:center;gap:.75rem;margin:.95rem 0;scroll-margin-top:1.5rem;outline:none}
+.stepLine b{color:var(--violet);font-size:.81rem;letter-spacing:.09em}
+#survey .fields{font-size:.965rem;gap:1.1rem}
+#survey label{min-width:0}
+#survey .pin{align-items:baseline;gap:.7rem}#limit{white-space:nowrap;font-size:.78rem}
+#survey .topicActions{margin:1.6rem 0 0;gap:.5rem;justify-content:space-between;flex-wrap:nowrap}
+#survey .topicActions .actionBtn{margin-left:auto;width:auto}
+#survey .topicActions #prevPage{color:var(--violet);padding-inline:0}
+#result:empty{display:none}
+.fanArea{background:#f8f2fe}.previewBox{background:linear-gradient(150deg,#f6edff,#d9b7f4)}
+.ticketMaker{padding-block:6rem}.end{background:radial-gradient(ellipse at 32% 108%,#693499,transparent 68%),#221335}
+@media(max-width:1010px){
+header.wrap{min-height:0;padding:.74rem 0;row-gap:.6rem}.tools a{font-size:.78rem}.tools:before{margin-bottom:-.6rem}
+.intro{padding:3.7rem 0}.hero h1{font-size:9.95vw}.hero h1 small{font-size:1.23vw}.intro .over{font-size:.72rem;letter-spacing:.15em}
+.photo{left:37%}.intro p{font-size:1rem;max-width:38vw}.intro .notice{font-size:.78rem;margin-top:1rem}
+}
+@media(max-width:920px){
+#pesquisa figure{margin:0 auto -1.8rem;z-index:0}#pesquisa figure img{aspect-ratio:1.65;object-position:50% 32%;border-radius:1.4rem 1.4rem 0 0}
+#pesquisa{padding:2.4rem 0;max-width:36rem}#pesquisa .surveyBody{margin:0 auto;position:relative}
+.choices .route{gap:.8rem}.ticketMaker{padding-block:3.5rem}
+}
+@media(max-width:740px){
+.hero{background:radial-gradient(ellipse at 4% 86%,#572684,transparent 68%),#221137}
+.photo{position:relative;inset:auto;aspect-ratio:1.43;mask-image:none;order:initial;display:block}
+.hero{display:flex;flex-direction:column}.photo{order:-1}
+.photo:after{background:linear-gradient(0deg,#26143b 0%,#241239c4 8%,transparent 46%)}.photo{mask-image:linear-gradient(to top,transparent 0%,black 16%)}
+.intro{padding:0 0 2.4rem;margin:-12vw auto 0;align-items:center;text-align:center;width:90%}
+.hero h1{font-size:clamp(4.6rem,18.6vw,7.35rem);margin:0 0 1.55rem;order:-1}
+.hero h1 span{margin-left:.08em}.hero h1 small{font-size:.62rem;bottom:-.55em;right:-.8em}
+.intro .over{font-size:.7rem;margin:.3rem 0 0;letter-spacing:.22em}
+.intro p{max-width:26rem;margin:1rem 0 1.35rem;font-size:1rem;text-wrap:balance}
+.intro .notice{max-width:22rem;font-size:.77rem;margin-top:.8rem}
+.airline{display:none}.fanNav .primary{min-height:50px;padding:.86rem 1.5rem;gap:1rem}
+.choices{padding-top:3rem}.choices>p{font-size:.98rem}.choices .route{padding:.68rem .85rem;border-radius:1.1rem;bottom:.5rem;gap:.6rem;font-size:.85rem}.route .actionBtn{font-size:.93rem;padding:.77rem 1rem;min-height:0}
+.neutral{font-size:.96rem}.tools a{letter-spacing:-.02em}.brand{font-size:1.12rem}
+}
+@media(max-width:480px){
+#pesquisa{width:100%;padding:0;margin-top:1rem}#pesquisa figure img{border-radius:0;aspect-ratio:1.8}
+#pesquisa .surveyBody{border-radius:1.5rem 1.5rem 0 0;padding:1.8rem 5.2% 2.6rem}
+#survey .fields{font-size:.94rem}#survey .topicActions .actionBtn{font-size:.93rem;padding:.85rem 1rem}
+.choices h2{font-size:2.24rem}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
+
+</style>
 </head>
 <body>
 <header class="wrap"><a class="brand" href="https://www.instagram.com/boatoatbrasil/" target="_blank" rel="noopener"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><g transform="translate(20 20)"><ellipse cy="-10" rx="5.5" ry="10"/><ellipse cy="-10" rx="5.5" ry="10" transform="rotate(45)"/><ellipse cy="-10" rx="5.5" ry="10" transform="rotate(90)"/><ellipse cy="-10" rx="5.5" ry="10" transform="rotate(135)"/><ellipse cy="-10" rx="5.5" ry="10" transform="rotate(180)"/><ellipse cy="-10" rx="5.5" ry="10" transform="rotate(225)"/><ellipse cy="-10" rx="5.5" ry="10" transform="rotate(270)"/><ellipse cy="-10" rx="5.5" ry="10" transform="rotate(315)"/><circle r="4" fill="#40165a"/></g></svg>BoatOat Brasil</a><div class="tools"><a href="#weekend" data-i="concept"></a><a href="#mapa" data-i="mapNav"></a><a href="#cartao" data-i="passNav"></a><div class="langs" role="group" aria-label="Idioma / Language"><button lang="pt" data-lang="pt" aria-label="Português">PT</button><button lang="es" data-lang="es" aria-label="Español">ES</button><button lang="en" data-lang="en" aria-label="English">EN</button></div></div></header>
 <main>
 <section class="hero"><div class="intro">
 <div class="over" data-i="over"></div>
-<h1>BoatOat <span>Weekend</span><small>LATAM</small></h1>
+<h1>BoatOat <span>Weekend</span><small>LATAM</small><svg viewBox="0 0 68 80" aria-hidden="true"><path fill="currentColor" d="M33 0Q33 31 63 32Q33 34 33 66Q32 34 2 32Q32 30 33 0M58 48Q58 60 68 61Q58 61 58 74Q58 61 47 61Q58 60 58 48"/></svg></h1>
 <p data-i="intro"></p>
-<nav class="fanNav"><a class="primary" data-i="suggest" href="#weekend"></a><a class="cta" href="#pesquisa" data-i="action"></a></nav>
+<nav class="fanNav"><a class="primary" data-i="suggest" href="#weekend"></a></nav>
 <small class="notice" data-i="notice"></small></div>
-<div class="photo"><img id="art" src="boatoat.jpg" width="1200" height="735" alt="" fetchpriority="high"></div></section>
+<div class="photo"><img id="art" src="boatoat.jpg" width="1200" height="735" alt="" fetchpriority="high"></div><svg viewBox="0 0 720 140" fill="none" aria-hidden="true" class="airline"><path d="M-10 151C85 10 260 148 340 93C393 58 323 23 327 72C332 134 488 116 602 56" stroke="#fff" stroke-width="1.4" stroke-dasharray="6 7"/><path transform="translate(605 52) rotate(-23)" fill="#fff" d="M0 0 8-2 3-14 7-14 18-3H29Q37 0 29 3H18L7 14H3L8 2 0 1 -5 5H-8L-5 0 -8-5H-5Z"/><circle cx="711" cy="6" r="3" fill="white"/></svg></section>
 <section class="wrap choices" id="weekend"><div class="over" data-i="inspiration"></div><h2 id="titleChoice" data-i="titleChoice"></h2><p data-i="infoChoice"></p><div role="radiogroup" aria-labelledby="titleChoice"><div class="three"><label class="proposal"><input type="radio" name="format" form="survey" id="pick0" value="stage" required><span class="visual"><svg aria-hidden="true" viewBox="0 0 380 160"><defs><linearGradient id="sky0" x2="0" y2="1"><stop stop-color="#321349"/><stop offset="1" stop-color="#ae52d4"/></linearGradient></defs><path fill="url(#sky0)" d="M0 0h380v160H0z"/><path fill="#eacaff" opacity=".34" d="M85 0h17l145 136H117zm214 0h-17L134 136h130z"/><ellipse cx="190" cy="136" rx="126" ry="12" fill="#c783ed"/><g fill="#351547" stroke="#ffdcfc" stroke-width="3" transform="rotate(28 190 78)"><rect x="181" y="56" width="18" height="74" rx="9"/><circle cx="190" cy="48" r="22"/><path d="M168 48h44m-41 8h38m-38-16h38"/></g><path d="M0 161l-6 -16" stroke="#ffd99b" stroke-width="5" stroke-linecap="round"/><path d="M17 161l6 -17" stroke="#edd1ff" stroke-width="5" stroke-linecap="round"/><path d="M34 161l-6 -18" stroke="#feabf1" stroke-width="5" stroke-linecap="round"/><path d="M51 161l6 -19" stroke="#ffd99b" stroke-width="5" stroke-linecap="round"/><path d="M68 161l-6 -20" stroke="#edd1ff" stroke-width="5" stroke-linecap="round"/><path d="M85 161l6 -21" stroke="#feabf1" stroke-width="5" stroke-linecap="round"/><path d="M102 161l-6 -22" stroke="#ffd99b" stroke-width="5" stroke-linecap="round"/><path d="M119 161l6 -23" stroke="#edd1ff" stroke-width="5" stroke-linecap="round"/><path d="M136 161l-6 -24" stroke="#feabf1" stroke-width="5" stroke-linecap="round"/><path d="M153 161l6 -25" stroke="#ffd99b" stroke-width="5" stroke-linecap="round"/><path d="M170 161l-6 -26" stroke="#edd1ff" stroke-width="5" stroke-linecap="round"/><path d="M187 161l6 -27" stroke="#feabf1" stroke-width="5" stroke-linecap="round"/><path d="M204 161l-6 -28" stroke="#ffd99b" stroke-width="5" stroke-linecap="round"/><path d="M221 161l6 -29" stroke="#edd1ff" stroke-width="5" stroke-linecap="round"/><path d="M238 161l-6 -30" stroke="#feabf1" stroke-width="5" stroke-linecap="round"/><path d="M255 161l6 -31" stroke="#ffd99b" stroke-width="5" stroke-linecap="round"/><path d="M272 161l-6 -32" stroke="#edd1ff" stroke-width="5" stroke-linecap="round"/><path d="M289 161l6 -33" stroke="#feabf1" stroke-width="5" stroke-linecap="round"/><path d="M306 161l-6 -34" stroke="#ffd99b" stroke-width="5" stroke-linecap="round"/><path d="M323 161l6 -35" stroke="#edd1ff" stroke-width="5" stroke-linecap="round"/><path d="M340 161l-6 -36" stroke="#feabf1" stroke-width="5" stroke-linecap="round"/><path d="M357 161l6 -37" stroke="#ffd99b" stroke-width="5" stroke-linecap="round"/><path d="M374 161l-6 -38" stroke="#edd1ff" stroke-width="5" stroke-linecap="round"/><path d="M391 161l6 -39" stroke="#feabf1" stroke-width="5" stroke-linecap="round"/><path fill="#fff3d6" d="M320 19q0 14 13 14-13 0-13 14 0-14-13-14 13 0 13-14m-22 26q0 8 8 8-8 0-8 8 0-8-8-8 8 0 8-8"/></svg><b>01</b></span><span class="desc"><strong data-i="stage"></strong><span><b data-i="sat"></b><span data-i="stageA"></span></span><span><b data-i="sun"></b><span data-i="stageB"></span></span><span class="pickbtn"><span data-i="choose"></span><span data-i="selectedOpt"></span></span></span></label>
 <label class="proposal"><input type="radio" name="format" form="survey" id="pick1" value="table" required><span class="visual"><svg aria-hidden="true" viewBox="0 0 380 160"><defs><linearGradient id="sky1" x2="0" y2="1"><stop stop-color="#ac76c9"/><stop offset="1" stop-color="#ffdbcc"/></linearGradient></defs><path fill="url(#sky1)" d="M0 0h380v160H0z"/><circle cx="194" cy="100" r="81" fill="#ffe7c9" opacity=".56"/><path fill="#693369" d="M0 118q190-14 380 0v42H0z"/><g transform="translate(145 106) scale(-1,1)"><ellipse cy="18" rx="48" ry="7" fill="#cf91e1"/><circle cx="34" cy="-6" r="14" fill="none" stroke="#fff3f6" stroke-width="6"/><path d="M-34-23h68q0 42-34 42t-34-42" fill="#fff3f6"/><ellipse cy="-23" rx="34" ry="8" fill="#fff3f6"/><ellipse cy="-23" rx="29" ry="5" fill="#743659"/><path d="M0-37c-19-14 11-15 0-34" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g><g transform="translate(233 117) scale(1,1)"><ellipse cy="18" rx="48" ry="7" fill="#cf91e1"/><circle cx="34" cy="-6" r="14" fill="none" stroke="#fff3f6" stroke-width="6"/><path d="M-34-23h68q0 42-34 42t-34-42" fill="#fff3f6"/><ellipse cy="-23" rx="34" ry="8" fill="#fff3f6"/><ellipse cy="-23" rx="29" ry="5" fill="#743659"/><path d="M0-37c-19-14 11-15 0-34" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g><path d="M71 113L52 57m19 56 7-70m-7 70 23-51" stroke="#51224f" stroke-width="3"/><path fill="#532463" d="M55 120l6-33h19l5 33z"/><g fill="#fff1d5"><circle cx="52" cy="57" r="9"/><circle cx="78" cy="43" r="11"/><circle cx="94" cy="62" r="7"/></g><path fill="#fff3d6" d="M320 19q0 14 13 14-13 0-13 14 0-14-13-14 13 0 13-14m-22 26q0 8 8 8-8 0-8 8 0-8-8-8 8 0 8-8"/></svg><b>02</b></span><span class="desc"><strong data-i="table"></strong><span><b data-i="sat"></b><span data-i="tableA"></span></span><span><b data-i="sun"></b><span data-i="tableB"></span></span><span class="pickbtn"><span data-i="choose"></span><span data-i="selectedOpt"></span></span></span></label>
-<label class="proposal"><input type="radio" name="format" form="survey" id="pick2" value="trip" required><span class="visual"><svg aria-hidden="true" viewBox="0 0 380 160"><defs><linearGradient id="sky2" x2="0" y2="1"><stop stop-color="#9b66cd"/><stop offset="1" stop-color="#ffc899"/></linearGradient></defs><path fill="url(#sky2)" d="M0 0h380v160H0z"/><circle cx="256" cy="65" r="36" fill="#ffecbd"/><path fill="#9764bd" d="M0 93Q60 25 148 78T380 40V160H0Z"/><path fill="#64398b" d="M0 104Q70 116 160 81T380 92V160H0Z"/><path fill="#391f56" d="M0 89q115 46 200 18t180-5v58H0z"/><path fill="#f9cdee" d="M217 108q-145 21-51 28t-59 24h132q47-17-40-25t18-27"/><path d="M105 41q10 0 15 8 5-8 15-8m7-12q7 0 10 6 4-6 10-6" fill="none" stroke="#492059" stroke-width="3"/><path fill="#fff3d6" d="M320 19q0 14 13 14-13 0-13 14 0-14-13-14 13 0 13-14m-22 26q0 8 8 8-8 0-8 8 0-8-8-8 8 0 8-8"/></svg><b>03</b></span><span class="desc"><strong data-i="trip"></strong><span><b data-i="sat"></b><span data-i="tripA"></span></span><span><b data-i="sun"></b><span data-i="tripB"></span></span><span class="pickbtn"><span data-i="choose"></span><span data-i="selectedOpt"></span></span></span></label></div><label class="neutral"><input type="radio" name="format" form="survey" id="pick3" value="other"><span data-i="yourIdea"></span></label></div>
-<div class="route" id="route" hidden><a href="#pesquisa" class="actionBtn" data-i="nextChoice"></a><a href="#cartao" data-i="storyLink" id="cardJump"></a></div>
-<details class="sources"><summary data-i="sourceTitle"></summary><p><a href="https://www.gmm-tv.com/news/3779/" target="_blank" rel="noopener noreferrer">Love Out Loud Fan Fest</a> · <span data-i="inspoStage"></span></p><p><a href="https://www.siamzone.com/board/view.php?sid=4451138" target="_blank" rel="noopener noreferrer">BossNoeul Sweet Time</a> · <span data-i="inspoTable"></span></p><p><a href="https://www.naewna.com/entertain/830550" target="_blank" rel="noopener noreferrer">I Saw You in My Dream</a> · <span data-i="inspoTrip"></span></p></details></section><section class="wrap idea" id="pesquisa"><figure class="portrait"><img id="crowd" src="fans.jpg" width="868" height="1140" alt="" loading="lazy"></figure>
-<div><div class="over" data-i="editorial"></div><h2 data-i="headline"></h2>
-<form id="survey" autocomplete="off" method="post"><p data-i="pitch"></p>
+<label class="proposal"><input type="radio" name="format" form="survey" id="pick2" value="trip" required><span class="visual"><svg aria-hidden="true" viewBox="0 0 380 160"><defs><linearGradient id="sky2" x2="0" y2="1"><stop stop-color="#9b66cd"/><stop offset="1" stop-color="#ffc899"/></linearGradient></defs><path fill="url(#sky2)" d="M0 0h380v160H0z"/><circle cx="252" cy="61" r="37" fill="#ffedc8"/><path fill="#8957a3" d="M0 95v-28h20v12h8V62h24v19h9V49h8v-9h7v9h7v13h13v35h8V69h31v18h19V58h7v-8h7V34h3v16h6v8h7v28h23V70h12v17h16v-9h16v19h10V57h11v-9h4v9h10v35h9V67h12V42h26v23h25V40h23v90H0z"/>
+<path d="M0 104q33-25 91-7l63 6 79 2 53-17 94 6v68H0Z" fill="#4a275f"/>
+<g stroke="#ffbca8" stroke-width="1.45" fill="none"><path d="M188 31 L325 120 M202 31 L65 120"/><path d="M186.3 36 L316 120 M203.7 36 L74 120"/><path d="M184.6 41 L307 120 M205.4 41 L83 120"/><path d="M182.9 46 L298 120 M207.1 46 L92 120"/><path d="M181.2 51 L289 120 M208.8 51 L101 120"/><path d="M179.5 56 L280 120 M210.5 56 L110 120"/><path d="M177.8 61 L271 120 M212.2 61 L119 120"/><path d="M176.1 66 L262 120 M213.9 66 L128 120"/><path d="M174.4 71 L253 120 M215.6 71 L137 120"/><path d="M172.7 76 L244 120 M217.3 76 L146 120"/></g>
+<path d="M190 24h-7l24 96h13zm10 0h7l-24 96h-13z" fill="#fff0db"/><path fill="#ecb2d9" d="M0 116H380V123H0z"/><path fill="#724287" d="M0 127Q108 135 193 128T380 130V160H0Z"/><path stroke="#f5c7e4" d="M127 134h113m-92 6h29m45 0h78m-131 8h88" opacity=".74"/><path fill="#fff3d6" d="M320 19q0 14 13 14-13 0-13 14 0-14-13-14 13 0 13-14m-22 26q0 8 8 8-8 0-8 8 0-8-8-8 8 0 8-8"/></svg><b>03</b></span><span class="desc"><strong data-i="trip"></strong><span><b data-i="sat"></b><span data-i="tripA"></span></span><span><b data-i="sun"></b><span data-i="tripB"></span></span><span class="pickbtn"><span data-i="choose"></span><span data-i="selectedOpt"></span></span></span></label></div><label class="neutral"><input type="radio" name="format" form="survey" id="pick3" value="other"><span data-i="yourIdea"></span></label></div>
+<div class="route" id="route" hidden><a href="#pesquisa" class="actionBtn" data-i="nextChoice" id="routeNext"></a><a href="#cartao" data-i="storyLink" id="cardJump"></a></div>
+<details class="sources"><summary data-i="sourceTitle"></summary><p><a href="https://www.gmm-tv.com/news/3779/" target="_blank" rel="noopener noreferrer">Love Out Loud Fan Fest</a> · <span data-i="inspoStage"></span></p><p><a href="https://www.siamzone.com/board/view.php?sid=4451138" target="_blank" rel="noopener noreferrer">BossNoeul Sweet Time</a> · <span data-i="inspoTable"></span></p><p><a href="https://www.naewna.com/entertain/830550" target="_blank" rel="noopener noreferrer">I Saw You in My Dream</a> · <span data-i="inspoTrip"></span></p></details></section><section class="wrap idea" id="pesquisa"><figure class="portrait"><img id="crowd" src="fans.jpg" width="868" height="1140" alt="" loading="eager"></figure>
+<div class="surveyBody"><div class="over" data-i="surveyTitle"></div><h2 data-i="headline"></h2>
+<form id="survey" autocomplete="off" method="post" novalidate><div class="journey"><div class="meter" aria-hidden="true"><i id="meterFill"></i></div><div class="stepLine" tabindex="-1" id="stepLine"><b id="nowStep">01 / 03</b><strong id="stepName"></strong></div></div>
 <div class="recap"><strong id="recap"></strong><a href="#weekend" data-i="editChoice"></a></div>
-<div class="fields">
+<div id="leg0"><p class="small" data-i="travelLead"></p><div class="fields">
 <label class="full"><span data-i="residence"></span><select required id="residence"></select></label><label class="full" id="ufGroup" hidden><span data-i="ufLabel"></span><select id="uf"></select></label>
 <label><span data-i="month"></span><select required id="month"></select></label><label><span data-i="altMonth"></span><select required id="altMonth"></select></label><label class="full"><span data-i="askSP"></span><small data-i="spHint"></small><select required id="askSP"></select></label>
-<div class="full"><b data-i="cash"></b><small data-i="cashHint"></small></div>
+</div></div><div id="leg1" hidden><div class="fields"><div class="full"><b data-i="cash"></b><small data-i="cashHint"></small></div>
 <label><span data-i="money"></span><select required id="money"></select></label><label><span data-i="maxAmount"></span><input type="number" inputmode="numeric" min="0" step="1" max="999999999" id="amount"></label>
 <label class="full"><span data-i="pay"></span><select required id="pay"></select></label><label class="full"><span data-i="presale"></span><select required id="presale"></select></label>
-</div><div class="pin"><label for="ideaText" data-i="labelIdea"></label><small id="limit">0 / 600</small></div>
+</div></div><div id="leg2" hidden><div class="pin"><label for="ideaText" data-i="labelIdea"></label><small id="limit">0 / 600</small></div>
 <textarea rows="3" maxlength="600" id="ideaText" aria-describedby="ideaGuide" autocomplete="off"></textarea>
 <p class="small" id="ideaGuide" data-i="noPII"></p>
 <label class="agree"><input type="checkbox" id="agree" required><span data-i="agree"></span></label>
-<div class="topicActions"><button type="submit" id="submit" class="actionBtn" data-i="submit" disabled></button></div><output id="result" role="status" aria-live="polite"></output>
+</div><div class="topicActions"><button type="button" id="prevPage" hidden data-i="prevPage"></button><button type="button" id="nextPage" class="actionBtn" data-i="nextPage"></button><button type="submit" hidden id="submit" class="actionBtn" data-i="submit" disabled></button></div><output id="result" role="status" aria-live="polite"></output>
 </form><div id="donePanel" tabindex="-1" hidden><strong data-i="thanks"></strong><p data-i="success"></p><a class="actionBtn" href="#cartao" data-i="make"></a></div></div></section><section id="mapa" class="fanArea">
 <div class="wrap duo"><div class="mapPane"><svg id="region" viewBox="0 0 590 608" role="group" aria-labelledby="mapTitle"></svg>
 <small><a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> · 1:110m</small></div>
@@ -173,13 +264,23 @@ footer{gap:1rem;flex-wrap:wrap;font-size:.92rem;padding:2rem 0}.credit{font-size
 <details><summary data-i="q3"></summary><p data-i="a3"></p></details>
 <details><summary data-i="q4"></summary><p data-i="a4"></p></details>
 </div></section>
-<div class="end"><h2 data-i="end"></h2><p data-i="ask"></p><a class="cta" href="#pesquisa" data-i="action"></a><button id="share" class="share" data-i="share"></button><output id="feedback" aria-live="polite"></output></div></main>
+<div class="end"><h2 data-i="end"></h2><p data-i="ask"></p><a class="cta" href="#weekend" data-i="action"></a><button id="share" class="share" data-i="share"></button><output id="feedback" aria-live="polite"></output></div></main>
 <footer class="wrap"><span data-i="by"></span><div class="credit"><span data-i="credits"></span> · <a href="https://viewofthearts.com/2025/11/12/jib-dream-fanmeet-6-boat-and-oat-on-the-making-of-my-stubborn-and-working-together/" target="_blank" rel="noopener noreferrer">MFlow Entertainment / Jus in Bello</a> · <a href="https://www.thaipost.net/entertainment-news/787889/" target="_blank" rel="noopener noreferrer">Thai Post</a></div><a href="https://www.instagram.com/boatoatbrasil/" target="_blank" rel="noopener noreferrer">@boatoatbrasil</a></footer>
 
 <script>
 const links={"form":"","site":"","lang":""};
 const API="https://boatoat-weekend-latam.talk-br-thai.workers.dev/";
 const copy={
+stepTravel:["Sua viagem","Tu viaje","Your trip"],
+stepTicket:["Ingresso e pré-venda","Entrada y preventa","Ticket and presale"],
+stepIdea:["Sua sugestão","Tu sugerencia","Your suggestion"],
+nextPage:["Continuar","Continuar","Continue"],
+prevPage:["Voltar","Volver","Back"],
+travelLead:["Responda uma vez, por você. Mesmo que não consiga ir, sua resposta ajuda a entender o que dificulta a viagem.","Responde una vez y solo por ti. Aunque no puedas ir, tu respuesta nos ayuda a entender las dificultades del viaje.","Please answer once for yourself. Even if you can’t attend, your answer helps us understand travel barriers."],
+agenda:["Explorar as ideias","Ver las ideas","Explore the ideas"],
+surveyTitle:["São Paulo • Pesquisa de fãs","São Paulo • Encuesta de fans","São Paulo • Fan survey"],
+formError:["Escolha uma ideia ou marque que ainda não decidiu.","Elige una idea o indica que aún no lo sabes.","Pick an idea or select the undecided option."],
+
 mapNav:["Mapa","Mapa","Map"],
 passNav:["Cartão de embarque","Pase de abordar","Boarding pass"],
 network:["Fãs pela América Latina","Fans de Latinoamérica","Fans across Latin America"],
@@ -212,7 +313,7 @@ copiedStory:["Link copiado. Cole no adesivo de link dos Stories.","Enlace copiad
 concept:["Experiências","Experiencias","Experiences"],
 faq:["Dúvidas frequentes","Preguntas frecuentes","Questions"],
 over:["São Paulo • Brasil","São Paulo • Brasil","São Paulo • Brazil"],
-intro:["E se Boat e Oat passassem um fim de semana em São Paulo? A BoatOat Brasil quer ouvir as THURs de toda a América Latina. Escolha sua experiência favorita e conte se você viria.","¿Y si Boat y Oat pasaran un fin de semana en São Paulo? BoatOat Brasil quiere escuchar a las THURs de toda Latinoamérica. Elige tu experiencia favorita y cuéntanos si vendrías.","What if Boat and Oat spent a weekend in São Paulo? BoatOat Brasil wants to hear from THURs across Latin America. Pick your favorite experience and tell us if you could come."],
+intro:["Você viria a São Paulo para um fim de semana com Boat e Oat? Escolha entre três ideias ou conte a sua.","¿Vendrías a São Paulo a pasar un fin de semana con Boat y Oat? Elige entre tres ideas o propón la tuya.","Would you come to São Paulo for a weekend with Boat and Oat? Pick one of three ideas or share your own."],
 action:["Responder à pesquisa","Responder la encuesta","Take the survey"],
 notice:["Campanha independente de fãs. Ainda não há evento confirmado.","Iniciativa independiente de fans. Aún no hay un evento confirmado.","Independent fan initiative. No event has been confirmed."],
 q1:["E se eu não puder ir a São Paulo?","¿Y si no puedo ir a São Paulo?","What if I can’t get to São Paulo?"],
@@ -229,7 +330,7 @@ by:["Uma iniciativa da BoatOat Brasil","Una iniciativa de BoatOat Brasil","A Boa
 share:["Compartilhar campanha","Compartir campaña","Share campaign"],
 copied:["Link copiado!","¡Enlace copiado!","Link copied!"],
 alt:["Boat Yongyut e Oat Pasakorn em um retrato de estúdio.","Boat Yongyut y Oat Pasakorn en un retrato de estudio.","Studio portrait of Boat Yongyut and Oat Pasakorn."],
-suggest:["Escolher meu fim de semana","Elegir mi fin de semana","Choose my weekend"],
+suggest:["Escolher minha experiência","Elegir mi experiencia","Choose my experience"],
 editorial:["Pesquisa de interesse","Encuesta de interés","Fan survey"],
 headline:["Você viria a São Paulo?","¿Vendrías a São Paulo?","Would you come to São Paulo?"],
 pitch:["Pense nos dois dias em São Paulo e no que caberia no seu orçamento. Responda uma vez, por você, mesmo que não possa ir.","Piensa en los dos días en São Paulo y en tu presupuesto. Responde una vez por ti, aunque no puedas asistir.","Think about both days in São Paulo and what you could afford. Answer once for yourself, even if you couldn’t make it."],
@@ -311,7 +412,7 @@ function render(lang){
  document.querySelectorAll('[data-lang]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.lang===langs[i])));
  byId('art').alt=copy.alt[i];byId('feedback').textContent='';
  byId("crowd").alt=copy.crowdAlt[i];byId("ideaText").placeholder=copy.placeIdea[i];
- surveyLabels();languageExtras();
+ surveyLabels();stepUI();languageExtras();
  byId('share').hidden=!links.site;
 }
 const schema={"states":{"AC":"Acre","AL":"Alagoas","AP":"Amapá","AM":"Amazonas","BA":"Bahia","CE":"Ceará","DF":"Distrito Federal","ES":"Espírito Santo","GO":"Goiás","MA":"Maranhão","MT":"Mato Grosso","MS":"Mato Grosso do Sul","MG":"Minas Gerais","PA":"Pará","PB":"Paraíba","PR":"Paraná","PE":"Pernambuco","PI":"Piauí","RJ":"Rio de Janeiro","RN":"Rio Grande do Norte","RS":"Rio Grande do Sul","RO":"Rondônia","RR":"Roraima","SC":"Santa Catarina","SP":"São Paulo","SE":"Sergipe","TO":"Tocantins"},"money":["BRL","USD","ARS","BOB","CLP","COP","CRC","DOP","EUR","GTQ","HNL","MXN","NIO","PEN","PYG","UYU","VES"],"areas":null,"formats":["stage","table","trip","other"],"months":["1","2","3","4","5","6","7","8","9","10","11","12"],"pay":["upfront","instal","either","unsure","noBuy"],"askSP":["yesSP","travelSP","maybeSP","noSP"],"presale":["sure","likely","unsure","unlikely","never"]};
@@ -330,14 +431,39 @@ const passLabel=()=>choice()&&choice()!=="other"&&byId("includeChoice").checked?
 let sending=false,finished=false,receipt="";
 const receiptKey="boatoat.latam.survey.1";
 try{receipt=localStorage.getItem(receiptKey)||"";finished=!!receipt&&localStorage.getItem(receiptKey+".sent")===receipt}catch{}
+let leg=0;
+const titles=["stepTravel","stepTicket","stepIdea"];
+function stepUI(move=false){
+ titles.forEach((k,n)=>{byId("leg"+n).hidden=n!==leg});
+ byId("prevPage").hidden=!leg;
+ byId("nextPage").hidden=leg===2;
+ byId("submit").hidden=leg!==2;
+ byId("nowStep").textContent="0"+(leg+1)+" / 03";
+ byId("stepName").textContent=tr(titles[leg]);
+ byId("meterFill").style.width=((leg+1)*100/3)+"%";
+ byId("result").textContent="";
+ if(move){byId("stepLine").focus({preventScroll:true});byId("stepLine").scrollIntoView({block:"start"})}
+}
+function checkLeg(){
+ if(!choice()){byId("result").textContent=tr("formError");byId("titleChoice").scrollIntoView({block:"start"});picks[0].focus({preventScroll:true});return false}
+ for(const f of byId("leg"+leg).querySelectorAll("input,select,textarea"))if(!f.reportValidity())return false;
+ if(leg===0&&byId("month").value===byId("altMonth").value){byId("result").textContent=tr("checkMonth");return false}
+ if(leg===1){
+ const n=byId("amount").value,none=byId("pay").value==="noBuy";
+ if((((n!==""&&+n===0)||none)&&byId("presale").value!=="never")||(+n>0&&none)){byId("result").textContent=tr("checkCash");return false}
+ }
+ return true
+}
+byId("prevPage").onclick=()=>{if(leg>0&&!sending){leg--;stepUI(true)}};
+byId("nextPage").onclick=()=>{if(leg<2&&checkLeg()){leg++;stepUI(true)}};
 function chooseWeekend(){
  const fmt=choice();
  byId("recap").textContent=fmt?(fmt==="other"?tr("yourIdea"):tr("chosen")+" · "+tr(fmt)):tr("chooseFirst");
- byId("route").hidden=!fmt;byId("cardJump").hidden=!fmt||fmt==="other";
+ byId("route").hidden=!fmt;byId("routeNext").hidden=finished;byId("cardJump").hidden=!fmt||fmt==="other";
  byId("passOpt").hidden=!fmt||fmt==="other";
  byId("result").textContent="";
 }
-picks.forEach(p=>p.onchange=()=>{chooseWeekend();drawStory()});
+picks.forEach(p=>p.onchange=()=>{chooseWeekend();drawStory();if(!finished&&window.matchMedia?.("(max-width:920px)").matches)byId("route").scrollIntoView({block:"nearest"})});
 byId("includeChoice").onchange=drawStory;
 function showState(){
  const br=byId("residence").value==="BR";
@@ -368,6 +494,8 @@ byId("ideaText").oninput=()=>{byId("limit").textContent=byId("ideaText").value.l
 byId("survey").onsubmit=async event=>{
  event.preventDefault();
  if(finished||sending||!API)return;
+ if(leg<2){byId("nextPage").onclick();return}
+ if(!checkLeg())return;
  const val=k=>byId(k).value.trim(),msg=byId("result");
  try{
  if(!receipt)receipt=crypto.randomUUID();
@@ -375,7 +503,7 @@ byId("survey").onsubmit=async event=>{
  const r={id:receipt,lang:langs[i],format:choice(),residence:val("residence"),destination:"São Paulo",city:"",uf:val("residence")==="BR"?val("uf"):"",month:val("month"),altMonth:val("altMonth"),money:val("money"),amount:val("amount")===""?null:Number(val("amount")),pay:val("pay"),presale:val("presale"),askSP:val("askSP"),idea:val("ideaText"),agree:byId("agree").checked};
  const err=problem(r);
  if(err){msg.textContent=tr(err);return}
- sending=true;byId("submit").disabled=true;byId("submit").textContent=tr("sending");msg.textContent="";
+ sending=true;byId("prevPage").disabled=true;byId("submit").disabled=true;byId("submit").textContent=tr("sending");msg.textContent="";
  const res=await fetch(API,{method:"POST",referrerPolicy:"no-referrer",credentials:"omit",body:JSON.stringify(r),headers:{"Content-Type":"text/plain;charset=UTF-8"},signal:AbortSignal.timeout(25000)});
  if(!res.ok)throw Error();
  const answer=await res.json();
@@ -386,7 +514,7 @@ byId("survey").onsubmit=async event=>{
  if(regionCodes.includes(r.residence))selectArea(r.residence);
  originCode=r.residence;byId("origin").value=originCode;drawStory();refreshMap();
  }catch{msg.textContent=tr("retry")}
- finally{sending=false;byId("submit").disabled=finished;byId("submit").textContent=tr("submit")}
+ finally{sending=false;byId("prevPage").disabled=false;byId("submit").disabled=finished;byId("submit").textContent=tr("submit")}
 };
 document.querySelectorAll('[data-lang]').forEach(el=>el.onclick=()=>render(el.dataset.lang));
 byId('share').onclick=async()=>{
