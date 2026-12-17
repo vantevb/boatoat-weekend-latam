@@ -16,4 +16,4 @@ O serviço recebe uma consulta GET com `data=1` e retorna apenas o estado da pes
 
 ## Créditos
 
-A ilustração foi criada para a campanha BoatOat Weekend LATAM. A cartografia foi adaptada de [Natural Earth](https://www.naturalearthdata.com/) pelo [World Atlas](https://github.com/topojson/world-atlas) em escala 1:110 milhões.
+O retrato de Boat Yongyut e Oat Pasakorn foi divulgado por MFlow Entertainment e Jus in Bello em [View of the Arts](https://viewofthearts.com/2025/11/12/jib-dream-fanmeet-6-boat-and-oat-on-the-making-of-my-stubborn-and-working-together/). A imagem da dupla com os fãs foi publicada pelo [Thai Post](https://www.thaipost.net/entertainment-news/787889/). A cartografia foi adaptada de [Natural Earth](https://www.naturalearthdata.com/) pelo [World Atlas](https://github.com/topojson/world-atlas) em escala 1:110 milhões.
