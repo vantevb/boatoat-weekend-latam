@@ -10,7 +10,7 @@ O mapa representa respostas agrupadas por país ou território de residência. D
 
 ## Publicação
 
-Use GitHub Pages a partir da raiz da branch `main`. O site é estático e dispensa compilação. Configure a URL pública do aplicativo de contagens em `config.js`. Enquanto estiver vazia, o cartão funciona e a coleta permanece em preparação.
+Use GitHub Pages a partir da raiz da branch `root` (pasta `/(root)`). O site é estático e dispensa compilação. Configure a URL pública do aplicativo de contagens em `config.js`. Enquanto estiver vazia, o cartão funciona e a coleta permanece em preparação.
 
 O serviço recebe uma consulta GET com `data=1` e retorna apenas o estado da pesquisa, o link de resposta e as contagens por região. Nenhum arquivo de respostas, link de edição ou credencial deve ir para o repositório.
 
